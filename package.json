@@ -10,7 +10,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "mcp": "tsx tools/recipe-mcp/src/server.ts",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && node scripts/deploy.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",

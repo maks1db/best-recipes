@@ -59,7 +59,7 @@
   place-items: center;
   border-radius: 50%;
   color: var(--paper);
-  background: var(--forest);
+  background: var(--accent);
   font-size: 11px;
   transition: transform 0.25s ease;
 }

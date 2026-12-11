@@ -1,6 +1,6 @@
 import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
+import { parseMenuShare } from '@/entities/menu/model/share'
 import { buildShoppingList } from '@/entities/menu/model/shopping'
-import { weekDays, type PublishedMenu } from '@/entities/menu/model/types'
 import { getRecipeAssetUrl, getRecipeById } from '@/entities/recipe/model/recipes'
 import { pluralizePortions } from '@/shared/lib/format'
 import { useCopy } from '@/shared/lib/useCopy'
@@ -9,55 +9,18 @@ import { PageTransition } from '@/shared/ui/PageTransition'
 import { ShoppingList } from '@/widgets/shopping-list/ui/ShoppingList'
 import { motion } from 'motion/react'
 import { ArrowRight, Check, Copy, ShoppingBasket } from 'lucide-react'
-import { useEffect, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useMemo } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
 import './MenuPage.css'
 
 export function MenuPage() {
-  const { id = '' } = useParams()
+  const [searchParams] = useSearchParams()
+  const serializedItems = searchParams.get('recipes')
   const { recipes, status: recipesStatus, error: recipesError, reload } = useRecipeCatalog()
-  const [menu, setMenu] = useState<PublishedMenu | null>(null)
-  const [error, setError] = useState(false)
   const { copied, copy } = useCopy()
-  useDocumentTitle(menu?.title ?? 'Меню на неделю')
+  const sharedItems = useMemo(() => parseMenuShare(serializedItems), [serializedItems])
+  useDocumentTitle('Меню на неделю')
 
-  useEffect(() => {
-    let active = true
-    fetch(`/data/menus/${encodeURIComponent(id)}.json`)
-      .then((response) => {
-        if (!response.ok) throw new Error('Menu not found')
-        return response.json() as Promise<PublishedMenu>
-      })
-      .then((data) => {
-        if (active) setMenu(data)
-      })
-      .catch(() => {
-        if (active) setError(true)
-      })
-    return () => {
-      active = false
-    }
-  }, [id])
-
-  if (error) {
-    return (
-      <section className="empty-state container menu-not-found">
-        <h1>Меню не найдено</h1>
-        <p>Проверьте ссылку или соберите своё меню на неделю.</p>
-        <Link className="button button--primary" to="/planner">
-          Собрать меню
-        </Link>
-      </section>
-    )
-  }
-
-  if (!menu || recipesStatus === 'loading')
-    return (
-      <div className="menu-loading container">
-        <span />
-        <p>Собираем продукты…</p>
-      </div>
-    )
   if (recipesStatus === 'error') {
     return (
       <section className="empty-state container menu-not-found">
@@ -70,19 +33,44 @@ export function MenuPage() {
     )
   }
 
-  const shoppingItems = buildShoppingList(menu.items, recipes)
+  if (sharedItems.length === 0) {
+    return (
+      <section className="empty-state container menu-not-found">
+        <h1>Меню не найдено</h1>
+        <p>Проверьте ссылку или соберите своё меню на неделю.</p>
+        <Link className="button button--primary" to="/planner">
+          Собрать меню
+        </Link>
+      </section>
+    )
+  }
+
+  if (recipesStatus === 'loading') {
+    return (
+      <div className="menu-loading container">
+        <span />
+        <p>Собираем продукты…</p>
+      </div>
+    )
+  }
+
+  const menuItems = sharedItems.filter((item) => getRecipeById(recipes, item.recipeId))
+  const shoppingItems = buildShoppingList(menuItems, recipes)
+  const totalServings = menuItems.reduce((total, item) => total + item.servings, 0)
 
   return (
     <PageTransition className="menu-page">
       <header className="menu-hero">
         <div className="container">
           <span className="eyebrow">Меню на неделю</span>
-          <h1>{menu.title}</h1>
-          <p>{menu.description}</p>
+          <h1>Меню на неделю</h1>
+          <p>Выбранные рецепты и общий список покупок.</p>
           <div className="menu-hero__meta">
-            <span>{menu.items.length} рецептов</span>
+            <span>{menuItems.length} рецептов</span>
+            <span>
+              {totalServings} {pluralizePortions(totalServings)}
+            </span>
             <span>{shoppingItems.length} продуктов</span>
-            <span>7 дней</span>
           </div>
           <button
             className="button button--light no-print"
@@ -98,47 +86,35 @@ export function MenuPage() {
       <div className="container menu-layout">
         <section className="menu-recipes" aria-labelledby="menu-recipes-title">
           <div className="section-heading">
-            <span className="eyebrow">План на неделю</span>
-            <h2 id="menu-recipes-title">Что готовим</h2>
+            <span className="eyebrow">Еда на неделю</span>
+            <h2 id="menu-recipes-title">Выбранные блюда</h2>
           </div>
-          {weekDays.map((day) => {
-            const dayItems = menu.items.filter((item) => item.day === day.id)
-            if (dayItems.length === 0) return null
-            return (
-              <div className="menu-day" key={day.id}>
-                <h3>
-                  <span>{day.short}</span>
-                  {day.label}
-                </h3>
-                <div className="menu-day__recipes">
-                  {dayItems.map((item, index) => {
-                    const recipe = getRecipeById(recipes, item.recipeId)
-                    if (!recipe) return null
-                    return (
-                      <motion.div
-                        key={item.id}
-                        initial={{ opacity: 0, y: 15 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: index * 0.08 }}
-                      >
-                        <Link className="menu-recipe" to={`/recipes/${recipe.slug}`}>
-                          <img src={getRecipeAssetUrl(recipe.cover)} alt={recipe.title} />
-                          <span>
-                            <strong>{recipe.title}</strong>
-                            <small>
-                              {item.servings} {pluralizePortions(item.servings)} · {recipe.time} мин
-                            </small>
-                          </span>
-                          <ArrowRight size={19} />
-                        </Link>
-                      </motion.div>
-                    )
-                  })}
-                </div>
-              </div>
-            )
-          })}
+          <div className="menu-recipes__list">
+            {menuItems.map((item, index) => {
+              const recipe = getRecipeById(recipes, item.recipeId)
+              if (!recipe) return null
+              return (
+                <motion.div
+                  key={item.id}
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.06 }}
+                >
+                  <Link className="menu-recipe" to={`/recipes/${recipe.slug}`}>
+                    <img src={getRecipeAssetUrl(recipe.cover)} alt={recipe.title} />
+                    <span>
+                      <strong>{recipe.title}</strong>
+                      <small>
+                        {item.servings} {pluralizePortions(item.servings)} · {recipe.time} мин
+                      </small>
+                    </span>
+                    <ArrowRight size={19} />
+                  </Link>
+                </motion.div>
+              )
+            })}
+          </div>
         </section>
         <aside className="menu-shopping">
           <div className="menu-shopping__heading">

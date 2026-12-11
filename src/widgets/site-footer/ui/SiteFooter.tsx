@@ -26,9 +26,6 @@ export function SiteFooter() {
             <Link to="/planner">
               Меню на неделю <ArrowUpRight size={15} />
             </Link>
-            <Link to="/menu/weekly">
-              Готовое меню <ArrowUpRight size={15} />
-            </Link>
           </div>
         </div>
       </div>

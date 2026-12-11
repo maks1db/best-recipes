@@ -7,17 +7,20 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import App from './app/App'
+import { FavoritesProvider } from './app/providers/FavoritesProvider'
 import { PlannerProvider } from './app/providers/PlannerProvider'
 import { RecipeCatalogProvider } from './app/providers/RecipeCatalogProvider'
 import './app/styles/index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <RecipeCatalogProvider>
-        <PlannerProvider>
-          <App />
-        </PlannerProvider>
+        <FavoritesProvider>
+          <PlannerProvider>
+            <App />
+          </PlannerProvider>
+        </FavoritesProvider>
       </RecipeCatalogProvider>
     </BrowserRouter>
   </StrictMode>,

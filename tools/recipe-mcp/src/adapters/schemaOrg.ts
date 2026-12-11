@@ -62,7 +62,11 @@ export function schemaOrgRecipe($: CheerioAPI, url: URL): RawRecipe {
   const recipes = $('script[type="application/ld+json"]')
     .map((_, element) => {
       try {
-        const content = $(element).contents().text().trim()
+        const content = $(element)
+          .contents()
+          .text()
+          .replace(/^\s*\/\/.*$/gm, '')
+          .trim()
         return findRecipes(JSON.parse(content))
       } catch {
         return []

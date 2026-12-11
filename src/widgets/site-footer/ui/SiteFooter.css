@@ -2,7 +2,7 @@
   margin-top: 110px;
   padding: 70px 0 24px;
   color: var(--paper);
-  background: var(--forest);
+  background: var(--accent);
 }
 
 .site-footer__top {
@@ -26,7 +26,7 @@
 
 .site-footer__links > div > span {
   margin-bottom: 8px;
-  color: #9fb39f;
+  color: #d2afa5;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -37,7 +37,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #f0f0e8;
+  color: #fff3ed;
   font-size: 14px;
 }
 
@@ -54,7 +54,7 @@
   justify-content: space-between;
   padding-top: 22px;
   border-top: 1px solid #ffffff24;
-  color: #9fb39f;
+  color: #d2afa5;
   font-size: 12px;
 }
 

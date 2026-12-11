@@ -1,5 +1,5 @@
-import type { RecipeCategory, RecipeAdapter } from '../types'
-import { imagesFromSelectors, textFromSelectors } from './html'
+import { cookingMethodLabels, type RecipeCategory, type RecipeAdapter } from '../types'
+import { imagesFromSelectors, recipeLinks, textFromSelectors } from './html'
 import { schemaOrgRecipe } from './schemaOrg'
 
 function categoryFromUrl(url: URL): RecipeCategory | undefined {
@@ -40,5 +40,17 @@ export const edaAdapter: RecipeAdapter = {
       steps: base.steps?.length ? base.steps : steps.map((text) => ({ text })),
       images: [...(base.images ?? []), ...gallery],
     }
+  },
+  search: {
+    buildUrl: (ingredients, method) => {
+      if (method === 'aerogril') return new URL('https://eda.ru/recepty/aerogril')
+      const url = new URL('https://eda.ru/search/recipe')
+      const query = ingredients.slice(0, 1)
+      if (method) query.push(cookingMethodLabels[method])
+      url.searchParams.set('query', query.join(' '))
+      return url
+    },
+    extract: ($, url) =>
+      recipeLinks($, url, /^\/recepty\/[^/]+\/[^/]+-\d+$/, new URL('https://eda.ru')),
   },
 }

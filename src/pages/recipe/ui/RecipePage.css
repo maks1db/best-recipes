@@ -69,6 +69,13 @@
   font-size: 12px;
 }
 
+.recipe-hero__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .recipe-hero__image {
   overflow: hidden;
   aspect-ratio: 1.15 / 1;
@@ -135,7 +142,7 @@
 }
 
 .servings-stepper button:hover {
-  background: var(--sage);
+  background: var(--accent-soft);
 }
 
 .servings-stepper > span {
@@ -157,7 +164,7 @@
 }
 
 .ingredients-list li {
-  border-bottom: 1px solid #e9e9e2;
+  border-bottom: 1px solid #eee2dd;
 }
 
 .ingredients-list label {
@@ -182,7 +189,7 @@
   height: 17px;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid #bbc4b9;
+  border: 1px solid #c9b5ad;
   border-radius: 5px;
   color: transparent;
   transition:
@@ -210,8 +217,8 @@
 
 .ingredients-list li.is-checked .custom-checkbox {
   color: #fff;
-  border-color: var(--forest);
-  background: var(--forest);
+  border-color: var(--accent);
+  background: var(--accent);
 }
 
 .ingredients-list li.is-checked .ingredient-name,
@@ -222,7 +229,7 @@
 
 .ingredients-panel__hint {
   margin: 18px 0 0;
-  color: #92998f;
+  color: #998883;
   font-size: 9px;
   line-height: 1.5;
 }
@@ -245,7 +252,7 @@
   width: 52px;
   height: 52px;
   place-items: center;
-  border: 1px solid #c9d0c5;
+  border: 1px solid #d6c1b8;
   border-radius: 50%;
   color: var(--orange);
   background: transparent;
@@ -258,7 +265,7 @@
 }
 
 .cooking-step__number:hover {
-  background: var(--sage);
+  background: var(--accent-soft);
 }
 
 .cooking-step h3 {
@@ -270,7 +277,7 @@
 
 .cooking-step p {
   margin-bottom: 0;
-  color: #535e54;
+  color: #5d4c49;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -287,7 +294,7 @@
 
 .cooking-step.is-checked .cooking-step__number {
   color: #fff;
-  background: var(--forest);
+  background: var(--accent);
 }
 
 .recipe-source {

@@ -1,0 +1,103 @@
+{
+  "id": "kartofel-po-derevenski-v-aerogrile",
+  "slug": "kartofel-po-derevenski-v-aerogrile",
+  "title": "Картофель по-деревенски в аэрогриле",
+  "description": "Картофельные дольки с чесноком и паприкой, запечённые в аэрогриле до золотистой корочки.",
+  "category": "dinner",
+  "cover": "kartofel-po-derevenski-v-aerogrile/cover.jpg",
+  "gallery": [
+    "kartofel-po-derevenski-v-aerogrile/cover.jpg",
+    "kartofel-po-derevenski-v-aerogrile/gallery-1.jpg",
+    "kartofel-po-derevenski-v-aerogrile/step-01.jpg",
+    "kartofel-po-derevenski-v-aerogrile/step-02.jpg",
+    "kartofel-po-derevenski-v-aerogrile/step-03.jpg",
+    "kartofel-po-derevenski-v-aerogrile/step-04.jpg",
+    "kartofel-po-derevenski-v-aerogrile/step-05.jpg"
+  ],
+  "time": 40,
+  "servings": 4,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Картофель",
+      "amount": 800,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Растительное масло",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Чеснок",
+      "amount": 3,
+      "unit": "зубчика",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Паприка",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Чесночный порошок",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Чёрный перец молотый",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте продукты. Картофель промойте и обсушите бумажными полотенцами.",
+      "image": "kartofel-po-derevenski-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Очистите картофель и нарежьте дольками толщиной 1–1,5 см. Молодой картофель с тонкой кожицей можно не очищать.",
+      "image": "kartofel-po-derevenski-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Полейте картофель маслом, добавьте чесночный порошок, паприку, соль и перец. Перемешайте, затем выложите дольки и зубчики чеснока на застеленную пергаментом решётку аэрогриля.",
+      "image": "kartofel-po-derevenski-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Запекайте при 190 °C примерно 25 минут, до золотистой корочки и готовности.",
+      "image": "kartofel-po-derevenski-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Переложите картофель на тарелку и подавайте.",
+      "image": "kartofel-po-derevenski-v-aerogrile/step-05.jpg"
+    }
+  ],
+  "tags": ["картофель", "аэрогриль", "гарнир", "ужин"],
+  "source": {
+    "name": "1000.menu",
+    "url": "https://1000.menu/cooking/104683-kartofel-po-derevenski-v-aerogrile"
+  }
+}

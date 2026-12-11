@@ -1,0 +1,188 @@
+{
+  "id": "sup-s-tykvoj-lyubimyj",
+  "slug": "sup-s-tykvoj-lyubimyj",
+  "title": "Суп с тыквой \"Любимый\"",
+  "description": "Наваристый суп с мясом, тыквой, картофелем и овсяными хлопьями, приготовленный в мультиварке.",
+  "category": "soups",
+  "cover": "sup-s-tykvoj-lyubimyj/cover.jpg",
+  "gallery": [
+    "sup-s-tykvoj-lyubimyj/cover.jpg",
+    "sup-s-tykvoj-lyubimyj/gallery-1.jpg",
+    "sup-s-tykvoj-lyubimyj/step-01.jpg",
+    "sup-s-tykvoj-lyubimyj/step-02.jpg",
+    "sup-s-tykvoj-lyubimyj/step-03.jpg",
+    "sup-s-tykvoj-lyubimyj/step-04.jpg",
+    "sup-s-tykvoj-lyubimyj/step-05.jpg",
+    "sup-s-tykvoj-lyubimyj/step-06.jpg",
+    "sup-s-tykvoj-lyubimyj/step-07.jpg",
+    "sup-s-tykvoj-lyubimyj/step-08.jpg",
+    "sup-s-tykvoj-lyubimyj/step-09.jpg",
+    "sup-s-tykvoj-lyubimyj/step-10.jpg"
+  ],
+  "time": 145,
+  "servings": 8,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Мясо",
+      "amount": 100,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Масло растительное",
+      "amount": 50,
+      "unit": "мл",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Лук репчатый",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Специи",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Вода",
+      "amount": 2,
+      "unit": "л",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Картофель",
+      "amount": 900,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Тыква",
+      "amount": 100,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Хлопья овсяные",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Яйцо куриное",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-12",
+      "name": "Укроп",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-13",
+      "name": "Пастернак",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-14",
+      "name": "Корневая петрушка",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "У меня сегодня гусятина. Можно взять любое мясо, любую часть, это не важно... Сначала приготовим бульон. На дно чаши наливаем 50 мл растительного масла, кладем мясо и лук. Включаем режим Жарка на 15 минут. с двух сторон обжариваем мясо.",
+      "image": "sup-s-tykvoj-lyubimyj/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Тем временем чистим лук и морковь. Натираем на терке. Лука я пока беру немного, мне еще нельзя много жаренного лука... Вы можете взять больше.",
+      "image": "sup-s-tykvoj-lyubimyj/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Добавляем к обжаренному мясу овощи, обжариваем и заливаем 0.5 л воды. Добавляем коренья: пастернак и корневая петрушка. Тушение на 30 минут. Когда закипит, немного посолить, чтобы мясо не было пресным. Готовый бульон перелить в другую посуду.",
+      "image": "sup-s-tykvoj-lyubimyj/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Начистить и нарезать картофель.",
+      "image": "sup-s-tykvoj-lyubimyj/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "В чашу налить 1 литр воды. Включить Мультиповар, 120 градусов, 40 минут. Когда вода закипит, добавить картофель и очищенную тыкву. Когда закипит, посолить.",
+      "image": "sup-s-tykvoj-lyubimyj/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Когда картофель сварится, вынуть тыкву и немного картофеля, потолочь.",
+      "image": "sup-s-tykvoj-lyubimyj/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Добавить обратно в картофель, влить мясной бульон с мясом и овощами. Тушение 1 час.",
+      "image": "sup-s-tykvoj-lyubimyj/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "За 10 минут до конца добавить овсяные хлопья ( по желанию) или другую крупу. Влить 0.5 л горячей кипяченой воды. Добавить взбитое вилкой и разбавленное в небольшом количестве воды сырое яйцо. Вы можете не добавлять. У меня же домашние яйца.",
+      "image": "sup-s-tykvoj-lyubimyj/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Когда МВ выключится, добавить мелко нарезанный укроп. Дать настояться под закрытой крышкой 15 минут.",
+      "image": "sup-s-tykvoj-lyubimyj/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Подавайте суп горячим.",
+      "image": "sup-s-tykvoj-lyubimyj/step-10.jpg"
+    }
+  ],
+  "tags": [
+    "суп",
+    "тыква",
+    "мясо",
+    "картофель",
+    "мультиварка"
+  ],
+  "source": {
+    "name": "Поварёнок",
+    "url": "https://www.povarenok.ru/recipes/show/93864/"
+  }
+}

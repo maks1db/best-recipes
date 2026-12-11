@@ -30,10 +30,15 @@
   text-align: left;
 }
 
-.recipe-picker__list > button:hover > svg {
+.recipe-picker__list > button:hover:not(:disabled) > svg {
   color: #fff;
-  background: var(--forest);
+  background: var(--accent);
   transform: rotate(90deg);
+}
+
+.recipe-picker__list > button:disabled {
+  cursor: default;
+  opacity: 0.5;
 }
 
 .recipe-picker__list img {

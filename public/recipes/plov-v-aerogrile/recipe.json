@@ -1,0 +1,159 @@
+{
+  "id": "plov-v-aerogrile",
+  "slug": "plov-v-aerogrile",
+  "title": "Плов с говядиной в аэрогриле",
+  "description": "Плов с говядиной, морковью, луком, чесноком и специями, приготовленный в аэрогриле.",
+  "category": "dinner",
+  "cover": "plov-v-aerogrile/cover.jpg",
+  "gallery": [
+    "plov-v-aerogrile/cover.jpg",
+    "plov-v-aerogrile/gallery-1.jpg",
+    "plov-v-aerogrile/step-01.jpg",
+    "plov-v-aerogrile/step-02.jpg",
+    "plov-v-aerogrile/step-03.jpg",
+    "plov-v-aerogrile/step-04.jpg",
+    "plov-v-aerogrile/step-05.jpg",
+    "plov-v-aerogrile/step-06.jpg",
+    "plov-v-aerogrile/step-07.jpg",
+    "plov-v-aerogrile/step-08.jpg",
+    "plov-v-aerogrile/step-09.jpg",
+    "plov-v-aerogrile/step-10.jpg",
+    "plov-v-aerogrile/step-11.jpg",
+    "plov-v-aerogrile/step-12.jpg"
+  ],
+  "time": 95,
+  "servings": 6,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Говядина",
+      "amount": 400,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Рис",
+      "amount": 400,
+      "unit": "г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Растительное масло",
+      "amount": 60,
+      "unit": "мл",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Лук репчатый",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Чеснок",
+      "amount": 40,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Сухие специи для плова",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Чёрный перец молотый",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте ингредиенты. Для плова можно использовать говядину или баранину.",
+      "image": "plov-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Тщательно промойте рис холодной водой, пока вода не станет прозрачной.",
+      "image": "plov-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Обсушите говядину и нарежьте её средними кубиками поперёк волокон.",
+      "image": "plov-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Очистите морковь и нарежьте соломкой.",
+      "image": "plov-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Очистите лук и нарежьте полукольцами.",
+      "image": "plov-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Разогрейте аэрогриль до 200 °C. Влейте в глубокую форму часть растительного масла и выложите говядину.",
+      "image": "plov-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Подрумяньте мясо около 15 минут, периодически перемешивая.",
+      "image": "plov-v-aerogrile/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Добавьте к мясу морковь, лук и оставшееся масло. Готовьте всё вместе ещё около 5 минут.",
+      "image": "plov-v-aerogrile/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Добавьте специи, соль и перец, перемешайте и готовьте ещё 2 минуты. Влейте кипяток, чтобы он слегка покрывал содержимое, и тушите около 10 минут при 160 °C.",
+      "image": "plov-v-aerogrile/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Очистите и промойте чеснок, вложите его в мясо. Сверху ровным слоем выложите промытый рис.",
+      "image": "plov-v-aerogrile/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Влейте горячую воду так, чтобы она поднималась над рисом на 2–2,5 см. Готовьте около 45 минут при 180 °C до готовности риса, аккуратно перемешивая каждые 15 минут.",
+      "image": "plov-v-aerogrile/step-11.jpg"
+    },
+    {
+      "id": "step-12",
+      "text": "Разложите плов по тарелкам и подавайте.",
+      "image": "plov-v-aerogrile/step-12.jpg"
+    }
+  ],
+  "tags": ["плов", "говядина", "рис", "аэрогриль", "ужин"],
+  "source": {
+    "name": "1000.menu",
+    "url": "https://1000.menu/cooking/101058-plov-v-aerogrile"
+  }
+}

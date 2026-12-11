@@ -1,28 +1,16 @@
 import { usePlanner } from '@/app/providers/usePlanner'
 import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
+import { buildMenuShareUrl } from '@/entities/menu/model/share'
 import { buildShoppingList } from '@/entities/menu/model/shopping'
-import { weekDays, type DayId, type PublishedMenu } from '@/entities/menu/model/types'
 import { getRecipeAssetUrl, getRecipeById } from '@/entities/recipe/model/recipes'
 import { RecipePicker } from '@/features/recipe-picker/ui/RecipePicker'
 import { pluralizePortions } from '@/shared/lib/format'
 import { useCopy } from '@/shared/lib/useCopy'
 import { useDocumentTitle } from '@/shared/lib/useDocumentTitle'
-import { Modal } from '@/shared/ui/Modal'
 import { PageTransition } from '@/shared/ui/PageTransition'
 import { ShoppingList } from '@/widgets/shopping-list/ui/ShoppingList'
 import { AnimatePresence, motion } from 'motion/react'
-import {
-  Check,
-  Copy,
-  Download,
-  Link2,
-  Minus,
-  Plus,
-  Share2,
-  ShoppingBasket,
-  Trash2,
-  X,
-} from 'lucide-react'
+import { Check, Copy, Link2, Minus, Plus, ShoppingBasket, Trash2, X } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './PlannerPage.css'
@@ -30,44 +18,19 @@ import './PlannerPage.css'
 export function PlannerPage() {
   const { items, addRecipe, removeRecipe, updateServings, clearMenu } = usePlanner()
   const { recipes } = useRecipeCatalog()
-  const [pickerDay, setPickerDay] = useState<DayId | null>(null)
-  const [publishOpen, setPublishOpen] = useState(false)
-  const [publication, setPublication] = useState<PublishedMenu | null>(null)
+  const [pickerOpen, setPickerOpen] = useState(false)
   const { copied, copy } = useCopy()
   const shoppingItems = useMemo(() => buildShoppingList(items, recipes), [items, recipes])
+  const shareUrl = useMemo(() => buildMenuShareUrl(items, window.location.origin), [items])
+  const selectedRecipeIds = items.map((item) => item.recipeId)
   useDocumentTitle('Меню на неделю')
-
-  const openPublication = () => {
-    const id = `week-${Date.now().toString(36)}`
-    setPublication({
-      id,
-      title: 'Моё меню на неделю',
-      description: 'Подборка рецептов и список покупок на неделю.',
-      createdAt: new Date().toISOString().slice(0, 10),
-      items,
-    })
-    setPublishOpen(true)
-  }
-
-  const downloadPublication = () => {
-    if (!publication) return
-    const blob = new Blob([JSON.stringify(publication, null, 2)], { type: 'application/json' })
-    const url = URL.createObjectURL(blob)
-    const anchor = document.createElement('a')
-    anchor.href = url
-    anchor.download = `${publication.id}.json`
-    anchor.click()
-    URL.revokeObjectURL(url)
-  }
-
-  const publicationUrl = publication ? `${window.location.origin}/menu/${publication.id}` : ''
 
   return (
     <PageTransition className="planner-page container">
       <header className="planner-header">
         <div>
           <h1>Меню на неделю</h1>
-          <p>Список покупок обновляется автоматически.</p>
+          <p>Выберите блюда — список покупок и ссылка обновятся автоматически.</p>
         </div>
         <div className="planner-header__actions no-print">
           {items.length > 0 && (
@@ -79,95 +42,119 @@ export function PlannerPage() {
           <button
             className="button button--primary"
             type="button"
-            onClick={openPublication}
+            onClick={() => void copy(shareUrl)}
             disabled={items.length === 0}
           >
-            <Share2 size={17} />
-            Опубликовать меню
+            {copied ? <Check size={17} /> : <Link2 size={17} />}
+            {copied ? 'Ссылка скопирована' : 'Скопировать ссылку'}
           </button>
         </div>
       </header>
 
       <div className="planner-layout">
-        <section className="planner-board" aria-label="Рецепты по дням недели">
-          {weekDays.map((day, dayIndex) => {
-            const dayItems = items.filter((item) => item.day === day.id)
-            return (
-              <motion.div
-                className="planner-day"
-                key={day.id}
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: dayIndex * 0.05 }}
-              >
-                <header>
-                  <span>{day.short}</span>
-                  <h2>{day.label}</h2>
-                  <small>{dayItems.length || ''}</small>
-                </header>
-                <div className="planner-day__items">
-                  <AnimatePresence initial={false}>
-                    {dayItems.map((item) => {
-                      const recipe = getRecipeById(recipes, item.recipeId)
-                      if (!recipe) return null
-                      return (
-                        <motion.article
-                          className="planner-recipe"
-                          key={item.id}
-                          layout
-                          initial={{ opacity: 0, scale: 0.96 }}
-                          animate={{ opacity: 1, scale: 1 }}
-                          exit={{ opacity: 0, x: -20, height: 0 }}
-                        >
-                          <Link to={`/recipes/${recipe.slug}`}>
-                            <img src={getRecipeAssetUrl(recipe.cover)} alt="" />
-                          </Link>
-                          <div className="planner-recipe__content">
-                            <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
-                            <div className="planner-recipe__servings">
-                              <button
-                                type="button"
-                                onClick={() => updateServings(item.id, item.servings - 1)}
-                                aria-label="Уменьшить порции"
-                              >
-                                <Minus size={12} />
-                              </button>
-                              <span>
-                                {item.servings} {pluralizePortions(item.servings)}
-                              </span>
-                              <button
-                                type="button"
-                                onClick={() => updateServings(item.id, item.servings + 1)}
-                                aria-label="Увеличить порции"
-                              >
-                                <Plus size={12} />
-                              </button>
-                            </div>
-                          </div>
-                          <button
-                            className="planner-recipe__remove"
-                            type="button"
-                            onClick={() => removeRecipe(item.id)}
-                            aria-label={`Удалить ${recipe.title}`}
-                          >
-                            <X size={15} />
-                          </button>
-                        </motion.article>
-                      )
-                    })}
-                  </AnimatePresence>
-                  <button
-                    className="planner-day__add"
-                    type="button"
-                    onClick={() => setPickerDay(day.id)}
+        <section className="planner-board" aria-labelledby="planner-recipes-title">
+          <div className="planner-board__header">
+            <div>
+              <h2 id="planner-recipes-title">Выбранные блюда</h2>
+              <span>{items.length}</span>
+            </div>
+            <button
+              className="button button--outline"
+              type="button"
+              onClick={() => setPickerOpen(true)}
+            >
+              <Plus size={16} />
+              Добавить блюдо
+            </button>
+          </div>
+
+          <div className="planner-recipes">
+            <AnimatePresence initial={false}>
+              {items.map((item) => {
+                const recipe = getRecipeById(recipes, item.recipeId)
+                if (!recipe) return null
+                return (
+                  <motion.article
+                    className="planner-recipe"
+                    key={item.id}
+                    layout
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, x: -20, height: 0 }}
                   >
-                    <Plus size={15} />
-                    Добавить рецепт
-                  </button>
-                </div>
-              </motion.div>
-            )
-          })}
+                    <Link to={`/recipes/${recipe.slug}`}>
+                      <img src={getRecipeAssetUrl(recipe.cover)} alt="" />
+                    </Link>
+                    <div className="planner-recipe__content">
+                      <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
+                      <div className="planner-recipe__servings">
+                        <button
+                          type="button"
+                          onClick={() => updateServings(item.id, item.servings - 1)}
+                          disabled={item.servings === 1}
+                          aria-label="Уменьшить порции"
+                        >
+                          <Minus size={12} />
+                        </button>
+                        <span>
+                          {item.servings} {pluralizePortions(item.servings)}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => updateServings(item.id, item.servings + 1)}
+                          disabled={item.servings === 24}
+                          aria-label="Увеличить порции"
+                        >
+                          <Plus size={12} />
+                        </button>
+                      </div>
+                    </div>
+                    <button
+                      className="planner-recipe__remove"
+                      type="button"
+                      onClick={() => removeRecipe(item.id)}
+                      aria-label={`Удалить ${recipe.title}`}
+                    >
+                      <X size={15} />
+                    </button>
+                  </motion.article>
+                )
+              })}
+            </AnimatePresence>
+            {items.length === 0 && (
+              <button className="planner-empty" type="button" onClick={() => setPickerOpen(true)}>
+                <Plus size={22} />
+                <span>Добавьте первое блюдо</span>
+              </button>
+            )}
+          </div>
+
+          {items.length > 0 && (
+            <div className="planner-share no-print">
+              <div className="planner-share__heading">
+                <Link2 size={18} />
+                <span>
+                  <strong>Ссылка для публикации</strong>
+                  <small>В ней уже есть все блюда и порции</small>
+                </span>
+              </div>
+              <div className="planner-share__field">
+                <input
+                  aria-label="Ссылка на меню"
+                  readOnly
+                  value={shareUrl}
+                  onFocus={(event) => event.target.select()}
+                />
+                <button
+                  type="button"
+                  onClick={() => void copy(shareUrl)}
+                  aria-label="Копировать ссылку"
+                >
+                  {copied ? <Check size={17} /> : <Copy size={17} />}
+                </button>
+              </div>
+            </div>
+          )}
         </section>
 
         <aside className="planner-shopping">
@@ -177,7 +164,7 @@ export function PlannerPage() {
             </span>
             <div>
               <h2>Список покупок</h2>
-              <p>{shoppingItems.length} позиций на всю неделю</p>
+              <p>{shoppingItems.length} позиций для выбранных блюд</p>
             </div>
           </div>
           <ShoppingList items={shoppingItems} />
@@ -185,47 +172,15 @@ export function PlannerPage() {
       </div>
 
       <RecipePicker
-        open={pickerDay !== null}
-        onClose={() => setPickerDay(null)}
+        open={pickerOpen}
+        onClose={() => setPickerOpen(false)}
+        selectedRecipeIds={selectedRecipeIds}
         onSelect={(recipeId) => {
-          if (!pickerDay) return
           const recipe = getRecipeById(recipes, recipeId)
-          if (recipe) addRecipe(recipeId, pickerDay, recipe.servings)
-          setPickerDay(null)
+          if (recipe) addRecipe(recipeId, recipe.servings)
+          setPickerOpen(false)
         }}
       />
-
-      <Modal
-        open={publishOpen}
-        onClose={() => setPublishOpen(false)}
-        title="Меню готово к публикации"
-        eyebrow="JSON + постоянная ссылка"
-      >
-        <div className="publish-steps">
-          <div>
-            <span>1</span>
-            <p>
-              Скачайте файл и сохраните его как
-              <br />
-              <code>public/data/menus/{publication?.id}.json</code>
-            </p>
-          </div>
-          <button className="button button--primary" type="button" onClick={downloadPublication}>
-            <Download size={17} />
-            Скачать JSON
-          </button>
-          <div>
-            <span>2</span>
-            <p>После сохранения файла меню будет доступно по этой ссылке:</p>
-          </div>
-          <button className="publish-link" type="button" onClick={() => void copy(publicationUrl)}>
-            <Link2 size={17} />
-            <span>{publicationUrl}</span>
-            {copied ? <Check size={17} /> : <Copy size={17} />}
-          </button>
-          <small>Для публикации на сайте пересоберите проект после добавления файла.</small>
-        </div>
-      </Modal>
     </PageTransition>
   )
 }

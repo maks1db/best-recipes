@@ -18,7 +18,7 @@
 }
 
 .shopping-list__actions button:hover {
-  background: var(--sage);
+  background: var(--accent-soft);
 }
 
 .shopping-list__progress {
@@ -75,7 +75,7 @@
 }
 
 .shopping-group li {
-  border-bottom: 1px solid #e4e5dc;
+  border-bottom: 1px solid #eaded8;
 }
 
 .shopping-group label {
@@ -107,8 +107,8 @@
 
 .shopping-group li.is-checked .custom-checkbox {
   color: #fff;
-  border-color: var(--forest);
-  background: var(--forest);
+  border-color: var(--accent);
+  background: var(--accent);
 }
 
 .shopping-group li.is-checked label > span:nth-last-child(2),

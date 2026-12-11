@@ -1,8 +1,14 @@
 import type { CheerioAPI } from 'cheerio'
-import type { RawRecipe } from '../types'
+import type { RawRecipe, RecipeSearchCandidate } from '../types'
 
 export const cleanText = (value: string | undefined | null) =>
   (value ?? '').replace(/\s+/g, ' ').trim()
+
+function parseDuration(value: string | undefined) {
+  const match = value?.match(/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?/i)
+  if (!match) return 0
+  return Number(match[1] ?? 0) * 1440 + Number(match[2] ?? 0) * 60 + Number(match[3] ?? 0)
+}
 
 export function absoluteUrl(value: string | undefined, base: URL): string | undefined {
   if (!value || value.startsWith('data:')) return undefined
@@ -44,12 +50,24 @@ export function microdataRecipe($: CheerioAPI, url: URL): RawRecipe {
     .map((image) => absoluteUrl(image, url))
     .filter((image): image is string => Boolean(image))
 
+  const totalTime = parseDuration($('[itemprop="totalTime"]').first().attr('content'))
+  const cookingTime =
+    parseDuration($('[itemprop="cookTime"]').first().attr('content')) +
+    parseDuration($('[itemprop="prepTime"]').first().attr('content'))
+  const yieldElement = $('[itemprop="recipeYield"]').first()
+  const servings = Number.parseInt(
+    yieldElement.attr('content') ?? cleanText(yieldElement.text()),
+    10,
+  )
+
   return {
     title: cleanText($('h1').first().text() || $('[itemprop="name"]').first().text()),
     description: cleanText($('meta[name="description"]').attr('content')),
     ingredients: [...new Set(ingredients)],
     steps,
     images: [...new Set(images)],
+    time: totalTime || cookingTime,
+    servings: Number.isFinite(servings) ? servings : undefined,
   }
 }
 
@@ -62,6 +80,28 @@ export function textFromSelectors($: CheerioAPI, selectors: string[]) {
     if (values.length > 0) return [...new Set(values)]
   }
   return []
+}
+
+export function recipeLinks(
+  $: CheerioAPI,
+  url: URL,
+  pathname: RegExp,
+  baseUrl = url,
+): RecipeSearchCandidate[] {
+  const recipes = new Map<string, RecipeSearchCandidate>()
+  $('a[href]').each((_, element) => {
+    const href = $(element).attr('href')
+    const title = cleanText($(element).text())
+    if (!href || title.length < 3) return
+    try {
+      const recipeUrl = new URL(href, baseUrl)
+      if (!pathname.test(recipeUrl.pathname) || recipes.has(recipeUrl.pathname)) return
+      recipes.set(recipeUrl.pathname, { title, url: recipeUrl.toString() })
+    } catch {
+      return
+    }
+  })
+  return [...recipes.values()]
 }
 
 export function imagesFromSelectors($: CheerioAPI, selectors: string[], url: URL) {

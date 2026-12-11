@@ -58,7 +58,7 @@ export function HomePage() {
         >
           <div className="home-hero__image-wrap">
             <img
-              src="/recipes/pasta-s-tomatami-i-bazilikom/cover.svg"
+              src={`${import.meta.env.BASE_URL}recipes/pasta-s-tomatami-i-bazilikom/cover.svg`}
               alt="Паста с томатами и базиликом"
             />
           </div>

@@ -15,6 +15,11 @@ export async function parseRecipe(input: string, category?: RecipeCategory) {
     )
   }
 
+  const $ = await fetchHtml(url)
+  return normalizeRecipe(adapter.extract($, url), adapter, url, category)
+}
+
+export async function fetchHtml(url: URL) {
   const response = await fetch(url, {
     headers: {
       'User-Agent': 'Mozilla/5.0 (compatible; BestRecipesBot/1.0; recipe collection importer)',
@@ -34,6 +39,5 @@ export async function parseRecipe(input: string, category?: RecipeCategory) {
   const buffer = await response.arrayBuffer()
   const charset = contentType.match(/charset=([^;\s]+)/i)?.[1] ?? 'utf-8'
   const html = new TextDecoder(charset).decode(buffer)
-  const $ = cheerio.load(html)
-  return normalizeRecipe(adapter.extract($, url), adapter, url, category)
+  return cheerio.load(html)
 }

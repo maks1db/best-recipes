@@ -1,3 +1,4 @@
+import { FavoriteButton } from '@/features/add-to-favorites/ui/FavoriteButton'
 import { AddToMenuButton } from '@/features/add-to-menu/ui/AddToMenuButton'
 import { formatTime } from '@/shared/lib/format'
 import { motion } from 'motion/react'
@@ -28,6 +29,7 @@ export function RecipeCard({ recipe, index = 0 }: { recipe: Recipe; index?: numb
           />
         </Link>
         <span className="recipe-card__category">{getCategoryLabel(recipe.category)}</span>
+        <FavoriteButton recipe={recipe} compact />
         <AddToMenuButton recipe={recipe} compact />
       </div>
       <div className="recipe-card__body">

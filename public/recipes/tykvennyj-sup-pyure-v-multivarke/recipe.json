@@ -1,0 +1,146 @@
+{
+  "id": "tykvennyj-sup-pyure-v-multivarke",
+  "slug": "tykvennyj-sup-pyure-v-multivarke",
+  "title": "Тыквенный суп-пюре в мультиварке",
+  "description": "Нежный тыквенный суп-пюре с картофелем, яблоком, сливочным сыром, имбирём и карри в мультиварке.",
+  "category": "soups",
+  "cover": "tykvennyj-sup-pyure-v-multivarke/cover.jpg",
+  "gallery": [
+    "tykvennyj-sup-pyure-v-multivarke/cover.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/gallery-1.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-01.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-02.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-03.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-04.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-05.jpg",
+    "tykvennyj-sup-pyure-v-multivarke/step-06.jpg"
+  ],
+  "time": 30,
+  "servings": 8,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Тыква",
+      "amount": 700,
+      "unit": "г",
+      "section": "vegetables",
+      "note": "очищенная"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Картофель",
+      "amount": 3,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Лук репчатый",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Чеснок",
+      "amount": 1,
+      "unit": "зубчик",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Имбирь",
+      "amount": 1,
+      "unit": "ломтик",
+      "section": "vegetables",
+      "note": "толщиной 0,5 см"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Карри",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Сыр сливочный",
+      "amount": 200,
+      "unit": "г",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Яблоко",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "fruits"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Вода",
+      "amount": 1.5,
+      "unit": "л",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Соль",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Масло растительное",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Для супа нам понадобятся такие продукты. Растительное масло на фото не попало.",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Овощи моем, чистим. Нарезанную полукольцами луковицу, измельченную дольку чеснока и натертый на мелкой терке имбирь обжариваем в 2х столовых ложках растительного масла. За 3 минуты до окончания программы добавляем чайную ложку карри (я использую неострую смесь \"Корма\") и даем специи как следует прогреться.",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "По окончании программы кладем в чашу мультиварки некрупно нарезанную тыкву ( предварительно освободив от всех \"несъедобностей\" ), картофель и яблоко. Заливаем овощи 1,5 литрами кипятка, добавляем столовую ложку соли, закрываем крышку мультиварки, выбираем программу \"Суп\" и выставляем на таймере 30 минут.",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "По окончании программы добавляем в суп 200г сливочного сыра ( в этот раз я купила сыр под названием \"Индия\", но это не принципиально ) и измельчаем погружным блендером или миксером.",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Проверяем на соль - сахар (мне как правило всего хватает). И подаем!",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Попробуйте суп и при необходимости добавьте соль или сахар. Подавайте горячим; суп хорошо сохраняет аромат при разогреве.",
+      "image": "tykvennyj-sup-pyure-v-multivarke/step-06.jpg"
+    }
+  ],
+  "tags": [
+    "суп-пюре",
+    "тыква",
+    "яблоко",
+    "сливочный сыр",
+    "мультиварка",
+    "суп"
+  ],
+  "source": {
+    "name": "Поварёнок",
+    "url": "https://www.povarenok.ru/recipes/show/114772/"
+  }
+}

@@ -28,6 +28,9 @@ export function SiteHeader() {
           <NavLink to="/recipes" onClick={() => setMenuOpen(false)}>
             Рецепты
           </NavLink>
+          <NavLink to="/favorites" onClick={() => setMenuOpen(false)}>
+            Избранное
+          </NavLink>
           <NavLink to="/planner" onClick={() => setMenuOpen(false)}>
             Меню на неделю
           </NavLink>

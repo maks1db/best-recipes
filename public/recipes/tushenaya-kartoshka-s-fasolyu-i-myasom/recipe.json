@@ -1,0 +1,198 @@
+{
+  "id": "tushenaya-kartoshka-s-fasolyu-i-myasom",
+  "slug": "tushenaya-kartoshka-s-fasolyu-i-myasom",
+  "title": "Тушеная картошка с фасолью и мясом",
+  "description": "Дуэт из свинины и фасоли весьма гармоничен. А если присоединить картошку, обед получается вкусным и сытным.",
+  "category": "dinner",
+  "cover": "tushenaya-kartoshka-s-fasolyu-i-myasom/cover.jpg",
+  "gallery": [
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/cover.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-01.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-02.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-03.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-04.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-05.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-06.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-07.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-08.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-09.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-10.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-11.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-12.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/step-13.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/gallery-1.jpg",
+    "tushenaya-kartoshka-s-fasolyu-i-myasom/gallery-2.jpg"
+  ],
+  "time": 120,
+  "servings": 7,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Картофель",
+      "amount": 6,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Свинина",
+      "amount": 600,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Фасоль отварная",
+      "amount": 1,
+      "unit": "стакан",
+      "note": "ёмкость 250 г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Лук репчатый",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Помидор",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Перец болгарский красный",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Перец Чили",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Морковь",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Томатная паста",
+      "amount": 70,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Масло растительное",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry",
+      "note": "для жарки"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-12",
+      "name": "Перец ч/м",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-13",
+      "name": "Чеснок",
+      "amount": 3,
+      "unit": "зуб.",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Для приготовления тушеной картошки с фасолью и мясом нам понадобятся продукты, указанные в списке.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Мясо нарезаем небольшими кусочками.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "У помидоров крестообразно разрезаем кожицу, отправляем их на одну минуту в кипящую воду, а затем - под холодную. После такой процедуры кожица будет легко сниматься.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Лук нарезаем полукольцами.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Морковь нарезаем брусочками.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Фасоль заранее отвариваем.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Свинину нарезаем небольшими кусочками и обжариваем на растительном масле, а когда она приобретёт слегка золотистый цвет, добавим к мясу лук и морковь. Продолжаем жарить вместе.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Помидоры нарезаем небольшими кубиками.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Картофель нарезаем дольками и отправляем к мясу и овощам.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Перемешиваем, добавляем болгарский перец, нарезанный небольшими кусочками, и перец Чили, нарезанный кружочками, а также 140 мл воды и тушим под закрытой крышкой приблизительно 15 минут.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Добавляем фасоль, помидоры и томатную пасту, солим и перчим.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-11.jpg"
+    },
+    {
+      "id": "step-12",
+      "text": "Добавляем выдавленный через пресс чеснок. Перемешиваем.",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-12.jpg"
+    },
+    {
+      "id": "step-13",
+      "text": "Вкусная, ароматная, насыщенная тушеная картошка с фасолью и мясом готова!",
+      "image": "tushenaya-kartoshka-s-fasolyu-i-myasom/step-13.jpg"
+    }
+  ],
+  "tags": [
+    "тушеная картошка с фасолью и мясом"
+  ],
+  "source": {
+    "name": "Аймкук",
+    "url": "https://www.iamcook.ru/showrecipe/12609"
+  }
+}

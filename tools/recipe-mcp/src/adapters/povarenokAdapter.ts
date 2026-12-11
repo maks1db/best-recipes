@@ -1,5 +1,33 @@
-import type { RecipeAdapter } from '../types'
-import { imagesFromSelectors, textFromSelectors } from './html'
+import { cookingMethodLabels, type CookingMethod, type RecipeAdapter } from '../types'
+import { imagesFromSelectors, recipeLinks, textFromSelectors } from './html'
+
+function encodeWindows1251(value: string) {
+  return [...value]
+    .flatMap((char) => {
+      if (char === ' ') return ['+']
+      if (/^[a-zA-Z0-9_.-]$/.test(char)) return [char]
+      const code = char.codePointAt(0) ?? 0
+      const byte =
+        code === 1025
+          ? 168
+          : code === 1105
+            ? 184
+            : code >= 1040 && code <= 1071
+              ? 192 + code - 1040
+              : code >= 1072 && code <= 1103
+                ? 224 + code - 1072
+                : code
+      return [`%${byte.toString(16).padStart(2, '0').toUpperCase()}`]
+    })
+    .join('')
+}
+
+function searchUrl(ingredients: string[], method?: CookingMethod) {
+  const query = ingredients.length
+    ? `ing=${encodeWindows1251(ingredients.join(','))}`
+    : `name=${encodeWindows1251(method ? cookingMethodLabels[method] : '')}`
+  return new URL(`https://www.povarenok.ru/recipes/search/?${query}`)
+}
 import { schemaOrgRecipe } from './schemaOrg'
 
 export const povarenokAdapter: RecipeAdapter = {
@@ -29,5 +57,9 @@ export const povarenokAdapter: RecipeAdapter = {
       steps: base.steps?.length ? base.steps : steps.map((text) => ({ text })),
       images: [...(base.images ?? []), ...gallery],
     }
+  },
+  search: {
+    buildUrl: searchUrl,
+    extract: ($, url) => recipeLinks($, url, /^\/recipes\/show\/\d+\/$/),
   },
 }

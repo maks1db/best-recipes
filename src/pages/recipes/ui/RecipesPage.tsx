@@ -1,3 +1,4 @@
+import { useFavorites } from '@/app/providers/useFavorites'
 import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
 import { categories } from '@/entities/recipe/model/categories'
 import { RecipeCard } from '@/entities/recipe/ui/RecipeCard'
@@ -6,19 +7,23 @@ import { PageTransition } from '@/shared/ui/PageTransition'
 import { SearchBar } from '@/shared/ui/SearchBar'
 import { CatalogState } from '@/shared/ui/CatalogState'
 import { AnimatePresence, motion } from 'motion/react'
-import { SearchX } from 'lucide-react'
-import { useSearchParams } from 'react-router-dom'
+import { Heart, SearchX } from 'lucide-react'
+import { Link, useSearchParams } from 'react-router-dom'
 import './RecipesPage.css'
 
-export function RecipesPage() {
+export function RecipesPage({ favoritesOnly = false }: { favoritesOnly?: boolean }) {
   const { recipes, status, error, reload } = useRecipeCatalog()
+  const { favoriteIds } = useFavorites()
   const [params, setParams] = useSearchParams()
   const query = params.get('q') ?? ''
   const category = params.get('category') ?? 'all'
-  useDocumentTitle('Коллекция рецептов')
+  useDocumentTitle(favoritesOnly ? 'Избранное' : 'Коллекция рецептов')
 
+  const sourceRecipes = favoritesOnly
+    ? recipes.filter((recipe) => favoriteIds.includes(recipe.id))
+    : recipes
   const normalizedQuery = query.trim().toLocaleLowerCase('ru')
-  const filtered = recipes.filter((recipe) => {
+  const filtered = sourceRecipes.filter((recipe) => {
     const matchesCategory = category === 'all' || recipe.category === category
     const haystack = [
       recipe.title,
@@ -41,7 +46,7 @@ export function RecipesPage() {
   return (
     <PageTransition className="recipes-page container">
       <header className="recipes-page__header">
-        <h1>Мои рецепты</h1>
+        <h1>{favoritesOnly ? 'Избранное' : 'Мои рецепты'}</h1>
         <SearchBar
           key={query}
           initialValue={query}
@@ -54,7 +59,7 @@ export function RecipesPage() {
           type="button"
           onClick={() => updateParams('category', 'all')}
         >
-          Все рецепты <span>{recipes.length}</span>
+          Все рецепты <span>{sourceRecipes.length}</span>
         </button>
         {categories.map((item) => (
           <button
@@ -64,7 +69,7 @@ export function RecipesPage() {
             onClick={() => updateParams('category', item.id)}
           >
             {item.label}
-            <span>{recipes.filter((recipe) => recipe.category === item.id).length}</span>
+            <span>{sourceRecipes.filter((recipe) => recipe.category === item.id).length}</span>
           </button>
         ))}
       </div>
@@ -84,11 +89,20 @@ export function RecipesPage() {
             ))}
           </AnimatePresence>
         </motion.div>
+      ) : favoritesOnly && sourceRecipes.length === 0 ? (
+        <motion.div className="empty-state" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+          <Heart size={42} strokeWidth={1.3} />
+          <h2>В избранном пока пусто</h2>
+          <p>Нажмите на сердце в карточке или на странице рецепта.</p>
+          <Link className="button button--primary" to="/recipes">
+            Перейти к рецептам
+          </Link>
+        </motion.div>
       ) : (
         <motion.div className="empty-state" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
           <SearchX size={42} strokeWidth={1.3} />
-          <h2>Такого рецепта пока нет</h2>
-          <p>Попробуйте другое название или посмотрите всю коллекцию.</p>
+          <h2>{favoritesOnly ? 'Ничего не найдено' : 'Такого рецепта пока нет'}</h2>
+          <p>Попробуйте другое название или измените категорию.</p>
           <button className="button button--primary" type="button" onClick={() => setParams({})}>
             Показать все рецепты
           </button>

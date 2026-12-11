@@ -2,6 +2,7 @@ import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
 import { getCategoryLabel } from '@/entities/recipe/model/categories'
 import { getRecipeAssetUrl, getRecipeBySlug } from '@/entities/recipe/model/recipes'
 import type { Recipe } from '@/entities/recipe/model/types'
+import { FavoriteButton } from '@/features/add-to-favorites/ui/FavoriteButton'
 import { AddToMenuButton } from '@/features/add-to-menu/ui/AddToMenuButton'
 import { formatAmount, formatTime, pluralizePortions } from '@/shared/lib/format'
 import { useDocumentTitle } from '@/shared/lib/useDocumentTitle'
@@ -86,7 +87,10 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
                 в исходном рецепте
               </span>
             </div>
-            <AddToMenuButton recipe={recipe} />
+            <div className="recipe-hero__actions">
+              <AddToMenuButton recipe={recipe} />
+              <FavoriteButton recipe={recipe} />
+            </div>
           </motion.div>
           <motion.div
             className="recipe-hero__image"

@@ -1,0 +1,217 @@
+{
+  "id": "lvovskij-borsch-v-multivarke",
+  "slug": "lvovskij-borsch-v-multivarke",
+  "title": "Львовский борщ в мультиварке",
+  "description": "Борщ под названием «Львовский» готовится со свеклой, но без капусты, а подается с сосисками.",
+  "category": "soups",
+  "cover": "lvovskij-borsch-v-multivarke/cover.jpg",
+  "gallery": [
+    "lvovskij-borsch-v-multivarke/cover.jpg",
+    "lvovskij-borsch-v-multivarke/step-01.jpg",
+    "lvovskij-borsch-v-multivarke/step-02.jpg",
+    "lvovskij-borsch-v-multivarke/step-03.jpg",
+    "lvovskij-borsch-v-multivarke/step-04.jpg",
+    "lvovskij-borsch-v-multivarke/step-05.jpg",
+    "lvovskij-borsch-v-multivarke/step-06.jpg",
+    "lvovskij-borsch-v-multivarke/step-07.jpg",
+    "lvovskij-borsch-v-multivarke/step-08.jpg",
+    "lvovskij-borsch-v-multivarke/step-09.jpg",
+    "lvovskij-borsch-v-multivarke/step-10.jpg",
+    "lvovskij-borsch-v-multivarke/step-11.jpg",
+    "lvovskij-borsch-v-multivarke/step-12.jpg",
+    "lvovskij-borsch-v-multivarke/step-13.jpg"
+  ],
+  "time": 220,
+  "servings": 4,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Свекла",
+      "amount": 200,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Свинина",
+      "amount": 350,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Картошка",
+      "amount": 160,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Лук",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "note": "средняя",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Масло подсолнечное",
+      "amount": 50,
+      "unit": "мл",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Томатная паста",
+      "amount": 40,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Сахар",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Уксус",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-12",
+      "name": "Сосиски",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-13",
+      "name": "Сметана",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "dairy",
+      "note": "для подачи"
+    },
+    {
+      "id": "ingredient-14",
+      "name": "Зелень петрушки",
+      "amount": 10,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-15",
+      "name": "Вода",
+      "amount": 2,
+      "unit": "л",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-16",
+      "name": "Корень петрушки сушеный",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовим ингредиенты.",
+      "image": "lvovskij-borsch-v-multivarke/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Начнем с приготовления пассеровки. Лук мелко нарежем, морковь натрем.",
+      "image": "lvovskij-borsch-v-multivarke/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Поджарим на программе «Жарка». У меня мультиварка автоматически отключается на этой программе, но нужно все же следить, чтобы не подгорело. Помешиваем. Готовую пассеровку откладываем.",
+      "image": "lvovskij-borsch-v-multivarke/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Свеклу для львовского борща нужно заранее отварить. Если используем мультиварку, то сделать это можно на любой программе, где температура равна или выше 100 градусов - «Суп», «Тушение», «Пароварка». Свеклу лучше выбрать не очень большую, чтобы варить не пришлось слишком долго. Варить, скорее всего, придется чуть больше часа. Пробуем. Вареную свеклу чистим и нарезаем соломкой.",
+      "image": "lvovskij-borsch-v-multivarke/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Добавляем к свекле немного воды, уксус, томатную пасту и тушим 10 минут, затем выкладываем в миску и отставляем. Томатную пасту для борща я использую домашнюю.",
+      "image": "lvovskij-borsch-v-multivarke/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Мясо нарезаем некрупными кусочками.",
+      "image": "lvovskij-borsch-v-multivarke/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Складываем в чашу мультиварки, добавляем сухой или свежий корень петрушки, заливаем водой, солим и ставим вариться на программе «Суп» 50 минут.",
+      "image": "lvovskij-borsch-v-multivarke/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Тем временем чистим картошку и нарезаем кубиками.",
+      "image": "lvovskij-borsch-v-multivarke/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Таким образом, подготовительную работу мы сделали: подготовили пассеровку, свеклу, картошку.",
+      "image": "lvovskij-borsch-v-multivarke/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Через 50 минут от начала варки бульона добавляем картошку. Варим 15 минут.",
+      "image": "lvovskij-borsch-v-multivarke/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Затем добавляем свеклу и пассеровку. Варим Львовский борщ в мультиварке до готовности еще минут 20 на той же программе.",
+      "image": "lvovskij-borsch-v-multivarke/step-11.jpg"
+    },
+    {
+      "id": "step-12",
+      "text": "В конце добавляем сахар, перец, зелень, лавровый лист.",
+      "image": "lvovskij-borsch-v-multivarke/step-12.jpg"
+    },
+    {
+      "id": "step-13",
+      "text": "Перед подачей бланшируем сосиски, нарезаем кружочками и добавляем в каждую тарелку по несколько кружочков. Подаем со сметаной.",
+      "image": "lvovskij-borsch-v-multivarke/step-13.jpg"
+    }
+  ],
+  "tags": [
+    "львовский борщ в мультиварке"
+  ],
+  "source": {
+    "name": "Аймкук",
+    "url": "https://www.iamcook.ru/showrecipe/15838"
+  }
+}

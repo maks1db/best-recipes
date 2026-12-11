@@ -28,9 +28,10 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/recipes" element={<RecipesPage />} />
+          <Route path="/favorites" element={<RecipesPage favoritesOnly />} />
           <Route path="/recipes/:slug" element={<RecipePage />} />
           <Route path="/planner" element={<PlannerPage />} />
-          <Route path="/menu/:id" element={<MenuPage />} />
+          <Route path="/menu" element={<MenuPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>

@@ -1,0 +1,108 @@
+{
+  "id": "hot-dog-v-aerogrile",
+  "slug": "hot-dog-v-aerogrile",
+  "title": "Хот-дог в аэрогриле",
+  "description": "Хот-доги с сосисками, маринованными огурцами, сыром, кетчупом и горчицей.",
+  "category": "dinner",
+  "cover": "hot-dog-v-aerogrile/cover.jpg",
+  "gallery": [
+    "hot-dog-v-aerogrile/cover.jpg",
+    "hot-dog-v-aerogrile/gallery-1.jpg",
+    "hot-dog-v-aerogrile/step-01.jpg",
+    "hot-dog-v-aerogrile/step-02.jpg",
+    "hot-dog-v-aerogrile/step-03.jpg",
+    "hot-dog-v-aerogrile/step-04.jpg",
+    "hot-dog-v-aerogrile/step-05.jpg",
+    "hot-dog-v-aerogrile/step-06.jpg",
+    "hot-dog-v-aerogrile/step-07.jpg"
+  ],
+  "time": 35,
+  "servings": 4,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Булочки для хот-догов",
+      "amount": 4,
+      "unit": "шт.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Сосиски",
+      "amount": 4,
+      "unit": "шт.",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Твёрдый сыр",
+      "amount": 100,
+      "unit": "г",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Маринованные огурцы",
+      "amount": 3,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Кетчуп",
+      "amount": 6,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Горчица готовая",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте ингредиенты. Сосиски можно использовать любые по вкусу.",
+      "image": "hot-dog-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Разрежьте булочки вдоль, не доводя разрез до конца.",
+      "image": "hot-dog-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Натрите сыр на крупной тёрке. Маринованные огурцы обсушите от рассола и нарежьте кружочками.",
+      "image": "hot-dog-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Очистите сосиски от заводской оболочки и сделайте на них неглубокие надрезы. Выложите в чашу аэрогриля и запекайте 5–7 минут при 180 °C.",
+      "image": "hot-dog-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Смажьте булочки внутри кетчупом и посыпьте половиной сыра. Вложите сосиски, разложите по бокам огурцы и посыпьте оставшимся сыром.",
+      "image": "hot-dog-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Выложите хот-доги в чашу аэрогриля и запекайте 4–5 минут при 200 °C, пока сыр не расплавится.",
+      "image": "hot-dog-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Перед подачей полейте хот-доги кетчупом и горчицей.",
+      "image": "hot-dog-v-aerogrile/step-07.jpg"
+    }
+  ],
+  "tags": ["хот-дог", "сосиски", "аэрогриль", "ужин"],
+  "source": {
+    "name": "1000.menu",
+    "url": "https://1000.menu/cooking/109919-xot-dog-v-aerogrile"
+  }
+}

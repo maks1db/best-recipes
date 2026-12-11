@@ -31,7 +31,7 @@ function parseRecipe(value: unknown, path: string): Recipe {
 }
 
 export async function loadRecipes(signal: AbortSignal): Promise<Recipe[]> {
-  const value = await fetchJson('/recipes/index.json', signal)
+  const value = await fetchJson(`${import.meta.env.BASE_URL}recipes/index.json`, signal)
   if (
     typeof value !== 'object' ||
     value === null ||
@@ -49,7 +49,10 @@ export async function loadRecipes(signal: AbortSignal): Promise<Recipe[]> {
       if (typeof path !== 'string' || !/^[a-z0-9-]+\/recipe\.json$/.test(path)) {
         throw new Error(`index.json: некорректный путь ${String(path)}`)
       }
-      return parseRecipe(await fetchJson(`/recipes/${path}`, signal), path)
+      return parseRecipe(
+        await fetchJson(`${import.meta.env.BASE_URL}recipes/${path}`, signal),
+        path,
+      )
     }),
   )
 }

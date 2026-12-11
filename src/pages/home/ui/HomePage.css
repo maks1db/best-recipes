@@ -27,7 +27,7 @@
 
 .home-hero__hints a {
   color: var(--ink);
-  border-bottom: 1px solid #b6bcb2;
+  border-bottom: 1px solid #c4b2aa;
 }
 
 .home-hero__visual {
@@ -57,8 +57,8 @@
   padding: 12px 15px;
   border: 1px solid #ffffff70;
   border-radius: 14px;
-  background: #fffef3ed;
-  box-shadow: 0 16px 38px #253c2c1f;
+  background: #fffaf7ed;
+  box-shadow: 0 16px 38px #4d30301f;
   backdrop-filter: blur(12px);
   font-size: 12px;
 }
@@ -88,8 +88,8 @@
   flex: 0 0 auto;
   place-items: center;
   border-radius: 50%;
-  color: var(--forest);
-  background: var(--sage);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .home-hero__doodle {
@@ -129,7 +129,7 @@
 }
 
 .category-pill:hover {
-  box-shadow: 0 12px 25px #24382d12;
+  box-shadow: 0 12px 25px #382b2c12;
   transform: translateY(-5px) rotate(-1deg);
 }
 
@@ -151,10 +151,10 @@
   background: #efd0b7;
 }
 .category-pill--dinner {
-  background: #dce5d5;
+  background: #d9dce8;
 }
 .category-pill--salads {
-  background: #d8e6c3;
+  background: #e6d8e4;
 }
 .category-pill--desserts {
   background: #eed8d4;

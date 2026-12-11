@@ -1,7 +1,7 @@
 .menu-hero {
   padding: 72px 0;
   color: var(--paper);
-  background: var(--forest);
+  background: var(--accent);
   text-align: center;
 }
 
@@ -22,7 +22,7 @@
 .menu-hero p {
   max-width: 600px;
   margin: 0 auto 22px;
-  color: #bfcebf;
+  color: #e2c3ba;
   font-size: 12px;
   line-height: 1.7;
 }
@@ -32,7 +32,7 @@
   justify-content: center;
   gap: 22px;
   margin-bottom: 28px;
-  color: #d7e0d5;
+  color: #f0d8d0;
   font-size: 10px;
 }
 
@@ -49,35 +49,14 @@
   gap: clamp(55px, 8vw, 100px);
 }
 
-.menu-day {
-  display: grid;
-  padding: 24px 0;
-  border-top: 1px solid var(--line);
-  grid-template-columns: 130px 1fr;
-  gap: 25px;
-}
-
-.menu-day > h3 {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0;
-  font-size: 11px;
-}
-
-.menu-day > h3 > span {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--sage);
-  font-size: 9px;
-}
-
-.menu-day__recipes {
+.menu-recipes__list {
   display: grid;
   gap: 10px;
+}
+
+.menu-recipes__list > div {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
 }
 
 .menu-recipe {
@@ -203,10 +182,6 @@
   }
   .menu-layout {
     padding-top: 50px;
-  }
-  .menu-day {
-    grid-template-columns: 1fr;
-    gap: 10px;
   }
   .menu-shopping {
     padding: 22px;

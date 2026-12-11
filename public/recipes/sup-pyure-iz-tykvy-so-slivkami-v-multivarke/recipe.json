@@ -1,0 +1,173 @@
+{
+  "id": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke",
+  "slug": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke",
+  "title": "Суп-пюре из тыквы со сливками в мультиварке",
+  "description": "Нежный суп-пюре из тыквы, картофеля и моркови со сливками и зеленью, приготовленный в мультиварке.",
+  "category": "soups",
+  "cover": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/cover.jpg",
+  "gallery": [
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/cover.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/gallery-1.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-01.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-02.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-03.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-04.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-05.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-06.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-07.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-08.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-09.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-10.jpg",
+    "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-11.jpg"
+  ],
+  "time": 30,
+  "servings": 5,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Тыква",
+      "amount": 350,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Картофель",
+      "amount": 3,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Лук репчатый",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Сливки",
+      "amount": 100,
+      "unit": "мл",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Оливковое масло",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Петрушка",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Укроп",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Зелёный лук",
+      "amount": 10,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Вода",
+      "amount": 500,
+      "unit": "мл",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовим продукты: овощи почистить и вымыть, зелень помыть и обсушить",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "В чашу мультиварки наливаем оливковое масло. Включаем режим \"Выпечка\". У меня он минимум 45 минут, через 15 минут выключим. Можно также воспользоваться режимом \"Мультиповар\" на 150 градусов",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Лук и морковь крупно нарезаем и высыпаем в разогретую чашу мультиварки",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Нарезаем тыкву и картофель произвольными кусочками, отправляем к моркови и луку",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Оставляем еще на 10 минут, изредка помешивая",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "А тем временем нарезаем зелень",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Выставляем режим \"Тушение\". У меня он 30 минут, но нам хватит и 20 минут",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Доливаем 0,5 л воды и оставляем тушится 15 минут до мягкости овощей. Точное время и режим зависят от особенностей работы вашей мультиварки. Подробнее об этом читайте в отдельной статье по ссылке в конце рецепта.",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Теперь протираем все в блендере. Лучше конечно воспользоваться погружным блендером, но мой, как на зло, сломался. Но можно использовать и обычную толкушку для картофеля",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Добавляем сливки и еще раз протираем получившуюся массу",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Выкладываем в тарелку и посыпаем зеленью, подаем с сухариками. Приятного аппетита!",
+      "image": "sup-pyure-iz-tykvy-so-slivkami-v-multivarke/step-11.jpg"
+    }
+  ],
+  "tags": [
+    "суп-пюре",
+    "тыква",
+    "сливки",
+    "мультиварка",
+    "суп"
+  ],
+  "source": {
+    "name": "1000.menu",
+    "url": "https://1000.menu/cooking/15217-sup-pure-iz-tykvy-so-slivkami-v-multivarke"
+  }
+}

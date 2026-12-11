@@ -1,0 +1,124 @@
+{
+  "id": "kurica-s-ovoschami-v-aerogrile",
+  "slug": "kurica-s-ovoschami-v-aerogrile",
+  "title": "Курица с овощами в аэрогриле",
+  "description": "Куриное филе, запечённое с кабачком, помидором, сладким перцем, морковью и сельдереем.",
+  "category": "dinner",
+  "cover": "kurica-s-ovoschami-v-aerogrile/cover.jpg",
+  "gallery": [
+    "kurica-s-ovoschami-v-aerogrile/cover.jpg",
+    "kurica-s-ovoschami-v-aerogrile/gallery-1.jpg",
+    "kurica-s-ovoschami-v-aerogrile/step-01.jpg",
+    "kurica-s-ovoschami-v-aerogrile/step-02.jpg",
+    "kurica-s-ovoschami-v-aerogrile/step-03.jpg",
+    "kurica-s-ovoschami-v-aerogrile/step-04.jpg",
+    "kurica-s-ovoschami-v-aerogrile/step-05.jpg"
+  ],
+  "time": 60,
+  "servings": 5,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Куриное филе",
+      "amount": 500,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Кабачок",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Помидор",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Перец сладкий",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Стебель сельдерея",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Растительное масло",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Сухие специи для курицы",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Смесь молотых перцев",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте ингредиенты. Замороженное куриное филе предварительно разморозьте в холодильнике.",
+      "image": "kurica-s-ovoschami-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Обсушите филе и нарежьте средними кусочками. Добавьте специи, соль и перец, перемешайте и оставьте мариноваться на 20 минут.",
+      "image": "kurica-s-ovoschami-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Нарежьте кабачок полукольцами, помидор дольками, морковь тонкими кольцами, перец и сельдерей кусочками. Смешайте овощи с маслом, солью и перцем, затем выложите в форму для запекания вместе с курицей.",
+      "image": "kurica-s-ovoschami-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Запекайте при 180 °C примерно 30 минут до готовности, перемешивая 1–2 раза.",
+      "image": "kurica-s-ovoschami-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Разложите курицу с овощами по тарелкам и подавайте.",
+      "image": "kurica-s-ovoschami-v-aerogrile/step-05.jpg"
+    }
+  ],
+  "tags": ["курица", "овощи", "аэрогриль", "ужин"],
+  "source": {
+    "name": "1000.menu",
+    "url": "https://1000.menu/cooking/105394-kurica-s-ovoschami-v-aerogrile"
+  }
+}

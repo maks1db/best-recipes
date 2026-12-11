@@ -60,11 +60,11 @@
 
 .recipes-page__filters button.is-active {
   color: #fff;
-  background: var(--forest);
+  background: var(--accent);
 }
 
 .recipes-page__filters button.is-active span {
-  color: #c3d1c5;
+  color: #edd3cb;
 }
 
 .recipes-page__result-meta {
