@@ -1,0 +1,101 @@
+{
+  "id": "lemon-chicken",
+  "slug": "kurica-s-limonom-i-rozmarinom",
+  "title": "Курица с лимоном и розмарином",
+  "description": "Сочные куриные бёдра с золотистой корочкой, запечённый лимон и ароматный соус прямо с противня.",
+  "category": "dinner",
+  "gallery": [
+    "kurica-s-limonom-i-rozmarinom/cover.svg"
+  ],
+  "time": 50,
+  "servings": 2,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "chicken",
+      "name": "Куриные бёдра",
+      "amount": 500,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "potato",
+      "name": "Молодой картофель",
+      "amount": 500,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "lemon",
+      "name": "Лимон",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "fruits"
+    },
+    {
+      "id": "garlic",
+      "name": "Чеснок",
+      "amount": 4,
+      "unit": "зубчика",
+      "section": "vegetables"
+    },
+    {
+      "id": "rosemary",
+      "name": "Розмарин",
+      "amount": 2,
+      "unit": "веточки",
+      "section": "vegetables"
+    },
+    {
+      "id": "oil",
+      "name": "Оливковое масло",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "salt",
+      "name": "Соль",
+      "amount": 0.75,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "pepper",
+      "name": "Чёрный перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "chicken-1",
+      "text": "Разогрейте духовку до 210 °C. Куриные бёдра обсушите бумажными полотенцами."
+    },
+    {
+      "id": "chicken-2",
+      "text": "Картофель разрежьте пополам, лимон — толстыми кружками. Выложите на противень вместе с чесноком."
+    },
+    {
+      "id": "chicken-3",
+      "text": "Добавьте курицу, полейте всё маслом, посолите и поперчите. Хорошо перемешайте картофель со специями, сверху разложите розмарин."
+    },
+    {
+      "id": "chicken-4",
+      "text": "Запекайте 35–40 минут, пока кожа не станет золотистой, а картофель — мягким."
+    },
+    {
+      "id": "chicken-5",
+      "text": "Оставьте блюдо на 5 минут вне духовки. Перед подачей полейте курицу соком с противня и запечённым лимоном."
+    }
+  ],
+  "tags": [
+    "курица",
+    "картофель",
+    "ужин",
+    "духовка",
+    "без лактозы"
+  ],
+  "cover": "kurica-s-limonom-i-rozmarinom/cover.svg"
+}

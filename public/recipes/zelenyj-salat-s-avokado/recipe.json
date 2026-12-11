@@ -1,0 +1,107 @@
+{
+  "id": "green-salad",
+  "slug": "zelenyj-salat-s-avokado",
+  "title": "Зелёный салат с авокадо",
+  "description": "Хрустящий огурец, спелый авокадо, зелень и лимонная заправка. Лёгкий сам по себе и отличный компаньон к ужину.",
+  "category": "salads",
+  "gallery": [
+    "zelenyj-salat-s-avokado/cover.svg"
+  ],
+  "time": 15,
+  "servings": 2,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "leaves",
+      "name": "Салатные листья",
+      "amount": 150,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "avocado",
+      "name": "Авокадо",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "fruits"
+    },
+    {
+      "id": "cucumber",
+      "name": "Огурец",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "peas",
+      "name": "Зелёный горошек",
+      "amount": 100,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "feta",
+      "name": "Фета",
+      "amount": 80,
+      "unit": "г",
+      "section": "dairy"
+    },
+    {
+      "id": "lemon",
+      "name": "Лимонный сок",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "fruits"
+    },
+    {
+      "id": "oil",
+      "name": "Оливковое масло",
+      "amount": 3,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "seeds",
+      "name": "Семена подсолнечника",
+      "amount": 20,
+      "unit": "г",
+      "section": "pantry"
+    },
+    {
+      "id": "salt",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "salad-1",
+      "text": "Салатные листья промойте и очень хорошо обсушите. Крупные листья порвите руками."
+    },
+    {
+      "id": "salad-2",
+      "text": "Огурец нарежьте лентами овощечисткой, авокадо — ломтиками. Фету раскрошите."
+    },
+    {
+      "id": "salad-3",
+      "text": "Смешайте лимонный сок, оливковое масло и щепотку соли до лёгкой эмульсии."
+    },
+    {
+      "id": "salad-4",
+      "text": "Соедините листья, огурец, горошек и половину заправки. Аккуратно перемешайте."
+    },
+    {
+      "id": "salad-5",
+      "text": "Сверху разложите авокадо и фету, посыпьте семенами и полейте оставшейся заправкой."
+    }
+  ],
+  "tags": [
+    "салат",
+    "авокадо",
+    "лёгкий ужин",
+    "вегетарианское"
+  ],
+  "cover": "zelenyj-salat-s-avokado/cover.svg"
+}

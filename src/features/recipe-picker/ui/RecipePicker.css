@@ -1,0 +1,80 @@
+.recipe-picker {
+  width: min(100%, 620px);
+}
+
+.recipe-picker .search-bar {
+  min-height: 52px;
+  margin-top: 24px;
+  padding-left: 16px;
+}
+
+.recipe-picker .search-bar__submit {
+  display: none;
+}
+
+.recipe-picker__list {
+  overflow-y: auto;
+  max-height: min(480px, 55vh);
+  margin-top: 16px;
+  padding-right: 4px;
+}
+
+.recipe-picker__list > button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 5px;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  text-align: left;
+}
+
+.recipe-picker__list > button:hover > svg {
+  color: #fff;
+  background: var(--forest);
+  transform: rotate(90deg);
+}
+
+.recipe-picker__list img {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.recipe-picker__list button > span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recipe-picker__list strong {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.recipe-picker__list small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.recipe-picker__list button > svg {
+  box-sizing: content-box;
+  padding: 7px;
+  border-radius: 50%;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.recipe-picker__list > p {
+  padding: 30px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}

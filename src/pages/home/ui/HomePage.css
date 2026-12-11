@@ -1,0 +1,246 @@
+.home-hero {
+  display: grid;
+  min-height: 650px;
+  align-items: center;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: clamp(45px, 6vw, 90px);
+  padding-block: 64px 76px;
+}
+
+.home-hero__content h1 {
+  margin: 0 0 32px;
+  font-family: var(--font-display);
+  font-size: clamp(64px, 6.3vw, 88px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.home-hero__hints {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 17px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.home-hero__hints a {
+  color: var(--ink);
+  border-bottom: 1px solid #b6bcb2;
+}
+
+.home-hero__visual {
+  position: relative;
+  padding: 0 18px 22px 0;
+}
+
+.home-hero__image-wrap {
+  overflow: hidden;
+  aspect-ratio: 0.88 / 1;
+  border-radius: 48% 48% 24px 24px;
+  background: #d8a78b;
+  box-shadow: 0 24px 70px #69432a1a;
+}
+
+.home-hero__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-note {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 15px;
+  border: 1px solid #ffffff70;
+  border-radius: 14px;
+  background: #fffef3ed;
+  box-shadow: 0 16px 38px #253c2c1f;
+  backdrop-filter: blur(12px);
+  font-size: 12px;
+}
+
+.hero-note small {
+  display: block;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.hero-note--recipe {
+  top: 19%;
+  right: -36px;
+}
+
+.hero-note--recipe > span:last-child {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.hero-note__icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--forest);
+  background: var(--sage);
+}
+
+.home-hero__doodle {
+  position: absolute;
+  right: -36px;
+  bottom: 4px;
+  width: 78px;
+  fill: none;
+  stroke: var(--orange);
+  stroke-linecap: round;
+  stroke-width: 1.4;
+  transform: rotate(12deg);
+}
+
+.home-categories {
+  padding-block: 55px 90px;
+  border-top: 1px solid var(--line);
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.category-pill {
+  display: flex;
+  min-height: 118px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 19px 17px;
+  border-radius: 16px;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.category-pill:hover {
+  box-shadow: 0 12px 25px #24382d12;
+  transform: translateY(-5px) rotate(-1deg);
+}
+
+.category-pill > span {
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.category-pill > svg:last-child {
+  position: absolute;
+  opacity: 0;
+}
+
+.category-pill--breakfast {
+  background: #f0dfc8;
+}
+.category-pill--soups {
+  background: #efd0b7;
+}
+.category-pill--dinner {
+  background: #dce5d5;
+}
+.category-pill--salads {
+  background: #d8e6c3;
+}
+.category-pill--desserts {
+  background: #eed8d4;
+}
+.category-pill--baking {
+  background: #e9dfca;
+}
+
+.home-recipes {
+  padding-bottom: 100px;
+}
+
+.home-recipes__more {
+  display: flex;
+  width: fit-content;
+  margin: 48px auto 0;
+}
+
+@media (max-width: 1050px) {
+  .home-hero {
+    min-height: 580px;
+    gap: 45px;
+  }
+  .home-hero__content h1 {
+    font-size: 65px;
+  }
+  .category-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .category-pill {
+    min-height: 100px;
+  }
+}
+
+@media (max-width: 800px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding-top: 50px;
+  }
+  .home-hero__content {
+    max-width: 650px;
+  }
+  .home-hero__content h1 {
+    font-size: clamp(60px, 12vw, 84px);
+  }
+  .home-hero__visual {
+    width: min(90%, 540px);
+    margin: 10px auto 0;
+  }
+  .home-hero__image-wrap {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+@media (max-width: 550px) {
+  .home-hero {
+    min-height: auto;
+    padding-block: 44px 60px;
+    gap: 50px;
+  }
+  .home-hero__content h1 {
+    font-size: 59px;
+  }
+  .home-hero__hints {
+    flex-wrap: wrap;
+  }
+  .home-hero__visual {
+    width: 95%;
+  }
+  .hero-note--recipe {
+    right: -14px;
+  }
+  .home-hero__doodle {
+    display: none;
+  }
+  .home-categories {
+    padding-block: 45px 70px;
+  }
+  .category-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .category-pill {
+    min-height: 96px;
+  }
+  .home-recipes {
+    padding-bottom: 65px;
+  }
+}

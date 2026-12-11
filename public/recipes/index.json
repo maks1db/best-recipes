@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "recipes": [
+    "ovsyanka-s-grushej/recipe.json",
+    "nezhnye-syrniki/recipe.json",
+    "tykvennyj-sup-krem/recipe.json",
+    "pasta-s-tomatami-i-bazilikom/recipe.json",
+    "kurica-s-limonom-i-rozmarinom/recipe.json",
+    "zelenyj-salat-s-avokado/recipe.json",
+    "yablochnyj-pirog/recipe.json"
+  ]
+}

@@ -1,0 +1,145 @@
+.shopping-list__actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.shopping-list__actions button {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  background: transparent;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.shopping-list__actions button:hover {
+  background: var(--sage);
+}
+
+.shopping-list__progress {
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.shopping-list__progress > div {
+  overflow: hidden;
+  height: 4px;
+  margin-top: 9px;
+  border-radius: 10px;
+  background: var(--paper-deep);
+}
+
+.shopping-list__progress > div > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--orange);
+  transition: width 0.35s ease;
+}
+
+.shopping-group {
+  margin-bottom: 28px;
+}
+
+.shopping-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.shopping-group h3 > span {
+  display: grid;
+  width: 19px;
+  height: 19px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--muted);
+  background: var(--paper-deep);
+  font-size: 8px;
+}
+
+.shopping-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shopping-group li {
+  border-bottom: 1px solid #e4e5dc;
+}
+
+.shopping-group label {
+  display: flex;
+  min-height: 45px;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.shopping-group input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.shopping-group label > span:nth-last-child(2) {
+  flex: 1;
+}
+
+.shopping-group label strong {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.shopping-group li.is-checked .custom-checkbox {
+  color: #fff;
+  border-color: var(--forest);
+  background: var(--forest);
+}
+
+.shopping-group li.is-checked label > span:nth-last-child(2),
+.shopping-group li.is-checked label strong {
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.shopping-empty {
+  padding: 24px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print,
+  .shopping-list__actions,
+  .shopping-list__progress {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+  .shopping-group {
+    break-inside: avoid;
+  }
+}

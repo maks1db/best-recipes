@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "recipe-parser": {
+      "command": "npm",
+      "args": ["run", "mcp"],
+      "cwd": ".",
+      "startupTimeoutMs": 30000,
+      "toolTimeoutMs": 45000
+    }
+  }
+}

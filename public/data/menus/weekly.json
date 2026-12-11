@@ -1,0 +1,15 @@
+{
+  "id": "weekly",
+  "title": "Неделя простых удовольствий",
+  "description": "Семь идей для завтраков и ужинов — без сложных ингредиентов и долгой готовки.",
+  "createdAt": "2026-12-11",
+  "items": [
+    { "id": "weekly-1", "day": "mon", "recipeId": "oatmeal", "servings": 2 },
+    { "id": "weekly-2", "day": "tue", "recipeId": "tomato-pasta", "servings": 2 },
+    { "id": "weekly-3", "day": "wed", "recipeId": "pumpkin-soup", "servings": 4 },
+    { "id": "weekly-4", "day": "thu", "recipeId": "lemon-chicken", "servings": 2 },
+    { "id": "weekly-5", "day": "fri", "recipeId": "green-salad", "servings": 2 },
+    { "id": "weekly-6", "day": "sat", "recipeId": "syrniki", "servings": 2 },
+    { "id": "weekly-7", "day": "sun", "recipeId": "apple-pie", "servings": 8 }
+  ]
+}
