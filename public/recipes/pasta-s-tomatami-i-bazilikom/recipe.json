@@ -5,7 +5,7 @@
   "description": "Простая паста в ярком томатном соусе с чесноком, пармезаном и большим количеством свежего базилика.",
   "category": "dinner",
   "gallery": [
-    "pasta-s-tomatami-i-bazilikom/cover.svg"
+    "pasta-s-tomatami-i-bazilikom/cover.jpg"
   ],
   "time": 25,
   "servings": 2,
@@ -98,5 +98,5 @@
     "ужин",
     "вегетарианское"
   ],
-  "cover": "pasta-s-tomatami-i-bazilikom/cover.svg"
+  "cover": "pasta-s-tomatami-i-bazilikom/cover.jpg"
 }

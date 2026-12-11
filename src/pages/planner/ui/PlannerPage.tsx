@@ -82,11 +82,11 @@ export function PlannerPage() {
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, x: -20, height: 0 }}
                   >
-                    <Link to={`/recipes/${recipe.slug}`}>
+                    <Link to={`/${recipe.slug}`}>
                       <img src={getRecipeAssetUrl(recipe.cover)} alt="" />
                     </Link>
                     <div className="planner-recipe__content">
-                      <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
+                      <Link to={`/${recipe.slug}`}>{recipe.title}</Link>
                       <div className="planner-recipe__servings">
                         <button
                           type="button"

@@ -96,6 +96,10 @@
   gap: clamp(55px, 8vw, 110px);
 }
 
+.recipe-layout > * {
+  min-width: 0;
+}
+
 .ingredients-panel {
   position: sticky;
   top: 110px;
@@ -199,6 +203,7 @@
 
 .ingredient-name {
   display: flex;
+  min-width: 0;
   flex: 1;
   flex-direction: column;
   transition: opacity 0.2s ease;
@@ -336,7 +341,7 @@
     grid-row: 2;
   }
   .recipe-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     margin-top: 55px;
   }
   .ingredients-panel {
@@ -345,6 +350,13 @@
   .ingredients-panel__heading {
     align-items: flex-end;
     flex-direction: row;
+  }
+}
+
+@media (max-width: 550px) {
+  .ingredients-panel__heading {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 

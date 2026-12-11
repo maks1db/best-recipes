@@ -35,6 +35,11 @@
   padding: 0 18px 22px 0;
 }
 
+.home-hero__recipe {
+  position: relative;
+  display: block;
+}
+
 .home-hero__image-wrap {
   overflow: hidden;
   aspect-ratio: 0.88 / 1;
@@ -73,6 +78,7 @@
 .hero-note--recipe {
   top: 19%;
   right: -36px;
+  max-width: min(280px, 85%);
 }
 
 .hero-note--recipe > span:last-child {

@@ -31,7 +31,7 @@ export function RecipePage() {
       <section className="empty-state container">
         <h1>Рецепт не найден</h1>
         <p>Возможно, ссылка устарела или в адресе есть опечатка.</p>
-        <Link className="button button--primary" to="/recipes">
+        <Link className="button button--primary" to="/catalog">
           Вернуться к рецептам
         </Link>
       </section>
@@ -57,11 +57,11 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
     <PageTransition className="recipe-page">
       <div className="container">
         <nav className="breadcrumbs" aria-label="Хлебные крошки">
-          <Link to="/recipes">
+          <Link to="/catalog">
             <ArrowLeft size={14} /> Рецепты
           </Link>
           <ChevronRight size={13} />
-          <Link to={`/recipes?category=${recipe.category}`}>
+          <Link to={`/catalog?category=${recipe.category}`}>
             {getCategoryLabel(recipe.category)}
           </Link>
         </nav>

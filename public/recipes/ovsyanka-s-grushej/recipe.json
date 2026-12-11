@@ -5,7 +5,7 @@
   "description": "Шелковистая каша на молоке, тёплая груша с корицей и хрустящие грецкие орехи. Завтрак, который будит не хуже кофе.",
   "category": "breakfast",
   "gallery": [
-    "ovsyanka-s-grushej/cover.svg"
+    "ovsyanka-s-grushej/cover.jpg"
   ],
   "time": 20,
   "servings": 2,
@@ -97,5 +97,5 @@
     "быстрый завтрак",
     "вегетарианское"
   ],
-  "cover": "ovsyanka-s-grushej/cover.svg"
+  "cover": "ovsyanka-s-grushej/cover.jpg"
 }

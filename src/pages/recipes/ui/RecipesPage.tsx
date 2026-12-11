@@ -94,7 +94,7 @@ export function RecipesPage({ favoritesOnly = false }: { favoritesOnly?: boolean
           <Heart size={42} strokeWidth={1.3} />
           <h2>В избранном пока пусто</h2>
           <p>Нажмите на сердце в карточке или на странице рецепта.</p>
-          <Link className="button button--primary" to="/recipes">
+          <Link className="button button--primary" to="/catalog">
             Перейти к рецептам
           </Link>
         </motion.div>

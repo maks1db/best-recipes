@@ -5,7 +5,7 @@
   "description": "Рассыпчатое тесто, много яблок и тонкий аромат корицы. Красивый повод позвать всех к столу.",
   "category": "baking",
   "gallery": [
-    "yablochnyj-pirog/cover.svg"
+    "yablochnyj-pirog/cover.jpg"
   ],
   "time": 75,
   "servings": 8,
@@ -101,5 +101,5 @@
     "выпечка",
     "выходные"
   ],
-  "cover": "yablochnyj-pirog/cover.svg"
+  "cover": "yablochnyj-pirog/cover.jpg"
 }

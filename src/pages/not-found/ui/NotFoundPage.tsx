@@ -9,7 +9,7 @@ export function NotFoundPage() {
       <span className="not-found__number">404</span>
       <h1>Страница не найдена</h1>
       <p>Проверьте адрес или вернитесь к рецептам.</p>
-      <Link className="button button--primary" to="/recipes">
+      <Link className="button button--primary" to="/catalog">
         <ArrowLeft size={18} /> К рецептам
       </Link>
     </section>

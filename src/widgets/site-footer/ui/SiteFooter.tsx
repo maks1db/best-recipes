@@ -11,13 +11,13 @@ export function SiteFooter() {
         <div className="site-footer__links">
           <div>
             <span>Рецепты</span>
-            <Link to="/recipes">
+            <Link to="/catalog">
               Все рецепты <ArrowUpRight size={15} />
             </Link>
-            <Link to="/recipes?category=breakfast">
+            <Link to="/catalog?category=breakfast">
               Завтраки <ArrowUpRight size={15} />
             </Link>
-            <Link to="/recipes?category=dinner">
+            <Link to="/catalog?category=dinner">
               Ужины <ArrowUpRight size={15} />
             </Link>
           </div>

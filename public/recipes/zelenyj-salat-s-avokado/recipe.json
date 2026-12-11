@@ -5,7 +5,7 @@
   "description": "Хрустящий огурец, спелый авокадо, зелень и лимонная заправка. Лёгкий сам по себе и отличный компаньон к ужину.",
   "category": "salads",
   "gallery": [
-    "zelenyj-salat-s-avokado/cover.svg"
+    "zelenyj-salat-s-avokado/cover.jpg"
   ],
   "time": 15,
   "servings": 2,
@@ -103,5 +103,5 @@
     "лёгкий ужин",
     "вегетарианское"
   ],
-  "cover": "zelenyj-salat-s-avokado/cover.svg"
+  "cover": "zelenyj-salat-s-avokado/cover.jpg"
 }

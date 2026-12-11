@@ -5,6 +5,7 @@ import { RecipeCatalogContext } from './recipe-catalog-context'
 
 export function RecipeCatalogProvider({ children }: { children: ReactNode }) {
   const [recipes, setRecipes] = useState<Recipe[]>([])
+  const [randomRecipe, setRandomRecipe] = useState<Recipe | null>(null)
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading')
   const [error, setError] = useState<string | null>(null)
   const [attempt, setAttempt] = useState(0)
@@ -14,6 +15,7 @@ export function RecipeCatalogProvider({ children }: { children: ReactNode }) {
     loadRecipes(controller.signal)
       .then((data) => {
         setRecipes(data)
+        setRandomRecipe(data.length ? data[Math.floor(Math.random() * data.length)] : null)
         setStatus('ready')
         setError(null)
       })
@@ -26,8 +28,14 @@ export function RecipeCatalogProvider({ children }: { children: ReactNode }) {
   }, [attempt])
 
   const value = useMemo(
-    () => ({ recipes, status, error, reload: () => setAttempt((value) => value + 1) }),
-    [recipes, status, error],
+    () => ({
+      recipes,
+      randomRecipe,
+      status,
+      error,
+      reload: () => setAttempt((value) => value + 1),
+    }),
+    [recipes, randomRecipe, status, error],
   )
 
   return <RecipeCatalogContext.Provider value={value}>{children}</RecipeCatalogContext.Provider>

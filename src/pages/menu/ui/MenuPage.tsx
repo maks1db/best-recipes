@@ -101,7 +101,7 @@ export function MenuPage() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.06 }}
                 >
-                  <Link className="menu-recipe" to={`/recipes/${recipe.slug}`}>
+                  <Link className="menu-recipe" to={`/${recipe.slug}`}>
                     <img src={getRecipeAssetUrl(recipe.cover)} alt={recipe.title} />
                     <span>
                       <strong>{recipe.title}</strong>

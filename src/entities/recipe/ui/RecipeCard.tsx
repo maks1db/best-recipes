@@ -19,7 +19,7 @@ export function RecipeCard({ recipe, index = 0 }: { recipe: Recipe; index?: numb
       transition={{ duration: 0.5, delay: Math.min(index * 0.07, 0.28) }}
     >
       <div className="recipe-card__media">
-        <Link to={`/recipes/${recipe.slug}`} aria-label={`Открыть рецепт «${recipe.title}»`}>
+        <Link to={`/${recipe.slug}`} aria-label={`Открыть рецепт «${recipe.title}»`}>
           <motion.img
             src={getRecipeAssetUrl(recipe.cover)}
             alt={recipe.title}
@@ -40,7 +40,7 @@ export function RecipeCard({ recipe, index = 0 }: { recipe: Recipe; index?: numb
           </span>
           <span>{recipe.difficulty}</span>
         </div>
-        <Link to={`/recipes/${recipe.slug}`} className="recipe-card__title-link">
+        <Link to={`/${recipe.slug}`} className="recipe-card__title-link">
           <h3>{recipe.title}</h3>
           <ArrowUpRight size={22} />
         </Link>

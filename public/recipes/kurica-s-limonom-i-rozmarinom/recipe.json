@@ -5,7 +5,7 @@
   "description": "Сочные куриные бёдра с золотистой корочкой, запечённый лимон и ароматный соус прямо с противня.",
   "category": "dinner",
   "gallery": [
-    "kurica-s-limonom-i-rozmarinom/cover.svg"
+    "kurica-s-limonom-i-rozmarinom/cover.jpg"
   ],
   "time": 50,
   "servings": 2,
@@ -97,5 +97,5 @@
     "духовка",
     "без лактозы"
   ],
-  "cover": "kurica-s-limonom-i-rozmarinom/cover.svg"
+  "cover": "kurica-s-limonom-i-rozmarinom/cover.jpg"
 }

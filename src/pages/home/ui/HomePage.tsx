@@ -1,7 +1,9 @@
 import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
 import { CatalogState } from '@/shared/ui/CatalogState'
 import { categories } from '@/entities/recipe/model/categories'
+import { getRecipeAssetUrl } from '@/entities/recipe/model/recipes'
 import { RecipeCard } from '@/entities/recipe/ui/RecipeCard'
+import { formatTime } from '@/shared/lib/format'
 import { useDocumentTitle } from '@/shared/lib/useDocumentTitle'
 import { PageTransition } from '@/shared/ui/PageTransition'
 import { SearchBar } from '@/shared/ui/SearchBar'
@@ -29,7 +31,7 @@ const categoryIcons = {
 }
 
 export function HomePage() {
-  const { recipes, status, error, reload } = useRecipeCatalog()
+  const { recipes, randomRecipe, status, error, reload } = useRecipeCatalog()
   useDocumentTitle('Мои рецепты')
 
   return (
@@ -45,9 +47,9 @@ export function HomePage() {
           <SearchBar />
           <div className="home-hero__hints">
             <span>Например:</span>
-            <Link to="/recipes?q=паста">паста</Link>
-            <Link to="/recipes?q=завтрак">завтрак</Link>
-            <Link to="/recipes?q=тыква">тыква</Link>
+            <Link to="/catalog?q=паста">паста</Link>
+            <Link to="/catalog?q=завтрак">завтрак</Link>
+            <Link to="/catalog?q=тыква">тыква</Link>
           </div>
         </motion.div>
         <motion.div
@@ -56,24 +58,35 @@ export function HomePage() {
           animate={{ opacity: 1, scale: 1, rotate: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="home-hero__image-wrap">
-            <img
-              src={`${import.meta.env.BASE_URL}recipes/pasta-s-tomatami-i-bazilikom/cover.svg`}
-              alt="Паста с томатами и базиликом"
-            />
-          </div>
-          <motion.div
-            className="hero-note hero-note--recipe"
-            animate={{ y: [0, -8, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-          >
-            <span className="hero-note__icon">
-              <Clock3 size={18} />
-            </span>
-            <span>
-              <small>25 минут</small>Паста с томатами
-            </span>
-          </motion.div>
+          {randomRecipe && (
+            <Link
+              className="home-hero__recipe"
+              to={`/${randomRecipe.slug}`}
+              aria-label={`Открыть рецепт «${randomRecipe.title}»`}
+            >
+              <div className="home-hero__image-wrap">
+                <motion.img
+                  src={getRecipeAssetUrl(randomRecipe.cover)}
+                  alt={randomRecipe.title}
+                  whileHover={{ scale: 1.04 }}
+                  transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                />
+              </div>
+              <motion.div
+                className="hero-note hero-note--recipe"
+                animate={{ y: [0, -8, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+              >
+                <span className="hero-note__icon">
+                  <Clock3 size={18} />
+                </span>
+                <span>
+                  <small>Случайный рецепт · {formatTime(randomRecipe.time)}</small>
+                  {randomRecipe.title}
+                </span>
+              </motion.div>
+            </Link>
+          )}
           <svg className="home-hero__doodle" viewBox="0 0 100 100" aria-hidden="true">
             <path d="M10 80c20 10 25-16 10-21-17-6-9-34 17-25 29 10 18 46-3 49-18 3-28-24-7-38 19-13 48-4 62-34" />
           </svg>
@@ -83,7 +96,7 @@ export function HomePage() {
       <section className="home-categories container" aria-labelledby="categories-title">
         <div className="section-heading section-heading--inline">
           <h2 id="categories-title">Категории</h2>
-          <Link className="text-link" to="/recipes">
+          <Link className="text-link" to="/catalog">
             Все рецепты <ArrowRight size={17} />
           </Link>
         </div>
@@ -100,7 +113,7 @@ export function HomePage() {
               >
                 <Link
                   className={`category-pill category-pill--${category.id}`}
-                  to={`/recipes?category=${category.id}`}
+                  to={`/catalog?category=${category.id}`}
                 >
                   <Icon size={22} strokeWidth={1.6} />
                   <span>{category.label}</span>
@@ -115,7 +128,7 @@ export function HomePage() {
       <section className="home-recipes container" aria-labelledby="recipes-title">
         <div className="section-heading section-heading--inline">
           <h2 id="recipes-title">Рецепты</h2>
-          <Link className="text-link" to="/recipes">
+          <Link className="text-link" to="/catalog">
             Все рецепты <ArrowRight size={17} />
           </Link>
         </div>
@@ -128,7 +141,7 @@ export function HomePage() {
         ) : (
           <CatalogState error={error} onRetry={reload} />
         )}
-        <Link className="button button--outline home-recipes__more" to="/recipes">
+        <Link className="button button--outline home-recipes__more" to="/catalog">
           Все рецепты <ArrowRight size={18} />
         </Link>
       </section>

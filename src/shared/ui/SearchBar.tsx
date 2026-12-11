@@ -29,7 +29,7 @@ export function SearchBar({
     event.preventDefault()
     const query = value.trim()
     if (onSearch) onSearch(query)
-    else navigate(query ? `/recipes?q=${encodeURIComponent(query)}` : '/recipes')
+    else navigate(query ? `/catalog?q=${encodeURIComponent(query)}` : '/catalog')
   }
 
   return (

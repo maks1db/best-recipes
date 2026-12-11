@@ -26,7 +26,7 @@ npm run preview
 npm run deploy
 ```
 
-Публичный адрес: `https://maks1db.github.io/recipes/`. В настройках GitHub Pages выберите `Deploy from a branch` → `master` → `/(root)`.
+Публичный адрес: `https://maks1db.github.io/recipes/`. В настройках GitHub Pages выберите `Deploy from a branch` → `master` → `/(root)`. Каталог находится по внутреннему маршруту `/catalog`, страницы рецептов — `/<slug>`.
 
 ## Поиск и импорт рецептов
 

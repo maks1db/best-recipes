@@ -5,7 +5,7 @@
   "description": "Яркий бархатный суп со сливками, свежим имбирём и поджаренными семечками. Согревает с первой ложки.",
   "category": "soups",
   "gallery": [
-    "tykvennyj-sup-krem/cover.svg"
+    "tykvennyj-sup-krem/cover.jpg"
   ],
   "time": 45,
   "servings": 4,
@@ -112,5 +112,5 @@
     "обед",
     "вегетарианское"
   ],
-  "cover": "tykvennyj-sup-krem/cover.svg"
+  "cover": "tykvennyj-sup-krem/cover.jpg"
 }

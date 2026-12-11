@@ -5,7 +5,7 @@
   "description": "Румяные снаружи и очень нежные внутри. Подавайте со сметаной и ягодами, пока сырники ещё тёплые.",
   "category": "breakfast",
   "gallery": [
-    "nezhnye-syrniki/cover.svg"
+    "nezhnye-syrniki/cover.jpg"
   ],
   "time": 30,
   "servings": 2,
@@ -90,5 +90,5 @@
     "завтрак",
     "вегетарианское"
   ],
-  "cover": "nezhnye-syrniki/cover.svg"
+  "cover": "nezhnye-syrniki/cover.jpg"
 }

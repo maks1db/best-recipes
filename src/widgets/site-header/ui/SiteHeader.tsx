@@ -25,7 +25,7 @@ export function SiteHeader() {
           className={`site-header__nav${menuOpen ? ' is-open' : ''}`}
           aria-label="Основная навигация"
         >
-          <NavLink to="/recipes" onClick={() => setMenuOpen(false)}>
+          <NavLink to="/catalog" onClick={() => setMenuOpen(false)}>
             Рецепты
           </NavLink>
           <NavLink to="/favorites" onClick={() => setMenuOpen(false)}>
