@@ -46,7 +46,7 @@ export function RecipesPage({ favoritesOnly = false }: { favoritesOnly?: boolean
   return (
     <PageTransition className="recipes-page container">
       <header className="recipes-page__header">
-        <h1>{favoritesOnly ? 'Избранное' : 'Мои рецепты'}</h1>
+        <h1>{favoritesOnly ? 'Избранное' : 'Кулинарные находки'}</h1>
         <SearchBar
           key={query}
           initialValue={query}

@@ -32,7 +32,7 @@ const categoryIcons = {
 
 export function HomePage() {
   const { recipes, randomRecipe, status, error, reload } = useRecipeCatalog()
-  useDocumentTitle('Мои рецепты')
+  useDocumentTitle('Кулинарные находки')
 
   return (
     <PageTransition>
@@ -43,7 +43,7 @@ export function HomePage() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.65, delay: 0.1 }}
         >
-          <h1>Мои рецепты</h1>
+          <h1>Кулинарные находки</h1>
           <SearchBar />
           <div className="home-hero__hints">
             <span>Например:</span>
