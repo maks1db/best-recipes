@@ -1,0 +1,95 @@
+.wake-lock-toggle {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .wake-lock-toggle {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--paper);
+    cursor: pointer;
+    transition:
+      border-color 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .wake-lock-toggle > svg {
+    flex: 0 0 auto;
+    color: var(--orange);
+  }
+
+  .wake-lock-toggle.is-active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .wake-lock-toggle.is-disabled {
+    cursor: default;
+    opacity: 0.55;
+  }
+
+  .wake-lock-toggle__copy {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .wake-lock-toggle__copy strong {
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .wake-lock-toggle__copy small {
+    color: var(--muted);
+    font-size: 9px;
+  }
+
+  .wake-lock-toggle__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .wake-lock-toggle__track {
+    position: relative;
+    width: 42px;
+    height: 24px;
+    flex: 0 0 auto;
+    border-radius: 100px;
+    background: #d8cac3;
+    transition: background 0.2s ease;
+  }
+
+  .wake-lock-toggle__track > span {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--white);
+    box-shadow: 0 2px 5px #382b2c26;
+    transition: transform 0.2s ease;
+  }
+
+  .wake-lock-toggle__input:checked + .wake-lock-toggle__track {
+    background: var(--accent);
+  }
+
+  .wake-lock-toggle__input:checked + .wake-lock-toggle__track > span {
+    transform: translateX(18px);
+  }
+
+  .wake-lock-toggle__input:focus-visible + .wake-lock-toggle__track {
+    outline: 3px solid color-mix(in srgb, var(--orange) 55%, transparent);
+    outline-offset: 3px;
+  }
+}

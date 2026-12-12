@@ -4,6 +4,7 @@ import { getRecipeAssetUrl, getRecipeBySlug } from '@/entities/recipe/model/reci
 import type { Recipe } from '@/entities/recipe/model/types'
 import { FavoriteButton } from '@/features/add-to-favorites/ui/FavoriteButton'
 import { AddToMenuButton } from '@/features/add-to-menu/ui/AddToMenuButton'
+import { WakeLockToggle } from '@/features/keep-screen-awake/ui/WakeLockToggle'
 import { formatAmount, formatTime, pluralizePortions } from '@/shared/lib/format'
 import { useDocumentTitle } from '@/shared/lib/useDocumentTitle'
 import { PageTransition } from '@/shared/ui/PageTransition'
@@ -131,6 +132,7 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
               </button>
             </div>
           </div>
+          <WakeLockToggle />
           <ul className="ingredients-list">
             {recipe.ingredients.map((ingredient) => (
               <li

@@ -138,6 +138,7 @@
   display: grid;
   width: 29px;
   height: 29px;
+  padding: 0;
   place-items: center;
   border: 1px solid var(--line);
   border-radius: 50%;
@@ -256,6 +257,7 @@
   display: grid;
   width: 52px;
   height: 52px;
+  padding: 0;
   place-items: center;
   border: 1px solid #d6c1b8;
   border-radius: 50%;
@@ -264,6 +266,7 @@
   font-family: var(--font-display);
   font-size: 21px;
   font-style: italic;
+  line-height: 1;
   transition:
     background 0.2s ease,
     color 0.2s ease;
