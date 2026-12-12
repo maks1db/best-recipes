@@ -28,7 +28,7 @@ npm run deploy
 
 Публичный адрес: `https://maks1db.github.io/recipes/`. В настройках GitHub Pages выберите `Deploy from a branch` → `master` → `/(root)`. Каталог находится по внутреннему маршруту `/catalog`, страницы рецептов — `/<slug>`.
 
-## Поиск и импорт рецептов
+## Поиск, импорт и удаление рецептов
 
 Поиск по ингредиентам и технике на 1000.menu, Поварёнке, Еда.ру, Food.ru, Pro Multivarka и Повар.ру:
 
@@ -40,6 +40,12 @@ npm run deploy
 
 ```text
 /skill:import-recipe <ссылка> [категория]
+```
+
+Для удаления рецепта вместе с локальными фотографиями:
+
+```text
+/skill:delete-recipe <slug или ссылка>
 ```
 
 Для импорта поддерживаются `1000.menu`, `povarenok.ru`, `eda.ru`, `food.ru`, `iamcook.ru`, `pro-multivarka.com` и `povar.ru`. MCP-сервер запускается командой `npm run mcp`; его адаптеры находятся в `tools/recipe-mcp/src/adapters/`.

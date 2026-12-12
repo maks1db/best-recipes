@@ -106,6 +106,7 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
 
       <div className="container recipe-layout">
         <aside className="ingredients-panel">
+          <WakeLockToggle />
           <div className="ingredients-panel__heading">
             <div>
               <span className="eyebrow">Подготовим</span>
@@ -132,7 +133,6 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
               </button>
             </div>
           </div>
-          <WakeLockToggle />
           <ul className="ingredients-list">
             {recipe.ingredients.map((ingredient) => (
               <li
