@@ -1,0 +1,117 @@
+{
+  "id": "spagetti-s-tomatnoj-pastoj",
+  "slug": "spagetti-s-tomatnoj-pastoj",
+  "title": "Спагетти с томатной пастой",
+  "description": "Подавать спагетти с томатной пастой можно как самостоятельно блюдо или как гарнир, дополнив его тертым сыром.",
+  "category": "dinner",
+  "cover": "spagetti-s-tomatnoj-pastoj/cover.jpg",
+  "gallery": [
+    "spagetti-s-tomatnoj-pastoj/cover.jpg",
+    "spagetti-s-tomatnoj-pastoj/step-01.jpg",
+    "spagetti-s-tomatnoj-pastoj/step-02.jpg",
+    "spagetti-s-tomatnoj-pastoj/step-03.jpg",
+    "spagetti-s-tomatnoj-pastoj/step-04.jpg"
+  ],
+  "time": 25,
+  "servings": 2,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Макароны",
+      "amount": 150,
+      "unit": "г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Томатная паста",
+      "amount": 2,
+      "unit": "ст. л.",
+      "note": "60 г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Репчатый лук",
+      "amount": 1,
+      "unit": "шт.",
+      "note": "80 г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Чеснок",
+      "amount": 1,
+      "unit": "зубчик",
+      "note": "5 г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Растительное масло",
+      "amount": 2,
+      "unit": "ст. л.",
+      "note": "34 г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Сахар",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "note": "4 г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Сыр",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Базилик",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Отварите спагетти в подсоленной кипящей воде согласно инструкции на упаковке. После этого откиньте на дуршлаг, дайте стечь воде. Помойте лук и чеснок, очистите от шелухи. Подготовьте сковороду для жарки.",
+      "image": "spagetti-s-tomatnoj-pastoj/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Влейте масло в сковороду и поставьте ее на плиту на средний огонь. Мелко порубите лук и переложите в сковороду. Измельчите чеснок, добавьте к луку и перемешайте. Обжаривайте ингредиенты 5-7 минут, помешивая. Затем добавьте сахар, томатную пасту и соль, перемешайте. Тушите соус 5 минут до загустения.",
+      "image": "spagetti-s-tomatnoj-pastoj/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Выложите на тарелку готовые спагетти. Сверху полейте блюдо готовым томатным соусом. Перемешайте ингредиенты, а затем подайте блюдо к столу.",
+      "image": "spagetti-s-tomatnoj-pastoj/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Аппетитные спагетти с томатным соусом украсьте тертым сыром и листьями базилика, а также помидорами черри.",
+      "image": "spagetti-s-tomatnoj-pastoj/step-04.jpg"
+    }
+  ],
+  "tags": [
+    "спагетти с томатной пастой"
+  ],
+  "source": {
+    "name": "Food.ru",
+    "url": "https://food.ru/recipes/158851-makarony-s-tomatnoi-pastoi"
+  }
+}

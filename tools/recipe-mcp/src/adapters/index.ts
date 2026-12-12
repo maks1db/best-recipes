@@ -1,4 +1,5 @@
 import { edaAdapter } from './edaAdapter'
+import { foodAdapter } from './foodAdapter'
 import { iamcookAdapter } from './iamcookAdapter'
 import { menu1000Adapter } from './menu1000Adapter'
 import { povarenokAdapter } from './povarenokAdapter'
@@ -9,6 +10,7 @@ export const adapters = [
   menu1000Adapter,
   povarenokAdapter,
   edaAdapter,
+  foodAdapter,
   iamcookAdapter,
   proMultivarkaAdapter,
   povarAdapter,

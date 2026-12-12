@@ -30,7 +30,7 @@ npm run deploy
 
 ## Поиск и импорт рецептов
 
-Поиск по ингредиентам и технике на 1000.menu, Поварёнке, Еда.ру, Pro Multivarka и Повар.ру:
+Поиск по ингредиентам и технике на 1000.menu, Поварёнке, Еда.ру, Food.ru, Pro Multivarka и Повар.ру:
 
 ```text
 /skill:find-recipes "курица, рис" "аэрогриль"
@@ -42,7 +42,7 @@ npm run deploy
 /skill:import-recipe <ссылка> [категория]
 ```
 
-Для импорта поддерживаются `1000.menu`, `povarenok.ru`, `eda.ru`, `iamcook.ru`, `pro-multivarka.com` и `povar.ru`. MCP-сервер запускается командой `npm run mcp`; его адаптеры находятся в `tools/recipe-mcp/src/adapters/`.
+Для импорта поддерживаются `1000.menu`, `povarenok.ru`, `eda.ru`, `food.ru`, `iamcook.ru`, `pro-multivarka.com` и `povar.ru`. MCP-сервер запускается командой `npm run mcp`; его адаптеры находятся в `tools/recipe-mcp/src/adapters/`.
 
 ## Хранение данных
 
