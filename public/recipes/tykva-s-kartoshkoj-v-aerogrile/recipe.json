@@ -1,0 +1,126 @@
+{
+  "id": "tykva-s-kartoshkoj-v-aerogrile",
+  "slug": "tykva-s-kartoshkoj-v-aerogrile",
+  "title": "Тыква с картошкой в аэрогриле",
+  "description": "Простое в приготовлении недорогое сезонное блюдо из овощей, которое можно приготовить и подать в пост или в качестве гарнира к мясным или рыбным блюдам. Также оно понравится веганам и вегетарианцам. Блюдо из серии \"Просто, быстро, полезно, недорого и вкусно\".",
+  "category": "dinner",
+  "cover": "tykva-s-kartoshkoj-v-aerogrile/cover.jpg",
+  "gallery": [
+    "tykva-s-kartoshkoj-v-aerogrile/cover.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-01.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-02.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-03.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-04.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-05.jpg",
+    "tykva-s-kartoshkoj-v-aerogrile/step-06.jpg"
+  ],
+  "time": 30,
+  "servings": 2,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Картофель",
+      "amount": 400,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Тыква",
+      "amount": 300,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Лук репчатый",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Чеснок",
+      "amount": null,
+      "unit": "зубчика",
+      "note": "4–5 зубчиков",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Сушеный орегано",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Сушеный чеснок",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Розмарин (веточка)",
+      "amount": 1,
+      "unit": "шт.",
+      "note": "веточка",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Масло растительное",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Соль, черный молотый перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Соберите необходимые продукты для приготовления картофеля и тыквы в аэрогриле. Тыкву для запекания возьмите мускатных сортов — она сладкая, ароматная, вкусная и быстро готовится. В качестве специй я взяла сушеный орегано, розмарин и молотый чеснок. Вы же можете взять те специи, которые нравятся вам.",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Тыкву очистите от семечек и кожуры, нарежьте ее небольшими кусочками.",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Картофель очистите и нарежьте тонкими дольками, так в готовом виде блюдо будет выглядеть более привлекательно. Лук нарежьте также дольками, а чеснок просто очистите от шелухи.",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "В подходящую миску выложите подготовленные овощи, добавьте специи и масло. Перемешайте.",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Переложите овощи в чашу аэрогриля на решетку в один слой и запекайте 20 минут при температуре 180 градусов. В процессе запекания один-два раза достаньте чашу аэрогриля и потрясите ее, чтобы овощи равномерно запеклись.",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Запеченные в аэрогриле тыква с картошкой готовы к подаче на стол. Приятного аппетита!",
+      "image": "tykva-s-kartoshkoj-v-aerogrile/step-06.jpg"
+    }
+  ],
+  "tags": [
+    "тыква с картошкой в аэрогриле"
+  ],
+  "source": {
+    "name": "Аймкук",
+    "url": "https://www.iamcook.ru/showrecipe/41044"
+  }
+}
