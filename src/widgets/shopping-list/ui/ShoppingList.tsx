@@ -4,6 +4,7 @@ import {
   sectionLabels,
   type ShoppingItem,
 } from '@/entities/menu/model/shopping'
+import { ShareShoppingList } from '@/features/share-shopping-list/ui/ShareShoppingList'
 import { useCopy } from '@/shared/lib/useCopy'
 import { Check, Clipboard, Printer } from 'lucide-react'
 import { useState } from 'react'
@@ -47,6 +48,7 @@ export function ShoppingList({
 
   return (
     <div className="shopping-list">
+      {showActions && <ShareShoppingList items={items} title="Что купить на неделю" />}
       {showActions && (
         <div className="shopping-list__actions no-print">
           <button type="button" onClick={copyList}>

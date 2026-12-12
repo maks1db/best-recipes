@@ -8,6 +8,7 @@ export interface ShoppingItem {
   name: string
   amount: number | null
   unit: string
+  note?: string
   section: IngredientSection
 }
 
@@ -51,7 +52,14 @@ export function buildShoppingList(items: MenuItem[], recipes: Recipe[]): Shoppin
         if (existing.amount !== null && amount !== null) existing.amount += amount
         else if (existing.amount === null && amount !== null) existing.amount = amount
       } else {
-        result.set(id, { id, name: ingredient.name, amount, unit, section: ingredient.section })
+        result.set(id, {
+          id,
+          name: ingredient.name,
+          amount,
+          unit,
+          note: ingredient.note,
+          section: ingredient.section,
+        })
       }
     }
   }
@@ -60,7 +68,7 @@ export function buildShoppingList(items: MenuItem[], recipes: Recipe[]): Shoppin
 }
 
 export function formatShoppingAmount(item: ShoppingItem) {
-  if (item.amount === null) return item.unit
+  if (item.amount === null) return item.note ?? item.unit
   if (item.unit === 'г' && item.amount >= 1000) return `${formatAmount(item.amount / 1000)} кг`
   if (item.unit === 'мл' && item.amount >= 1000) return `${formatAmount(item.amount / 1000)} л`
   return `${formatAmount(item.amount)} ${item.unit}`

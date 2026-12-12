@@ -1,17 +1,19 @@
 import { useRecipeCatalog } from '@/app/providers/useRecipeCatalog'
+import { buildShoppingList } from '@/entities/menu/model/shopping'
 import { getCategoryLabel } from '@/entities/recipe/model/categories'
 import { getRecipeAssetUrl, getRecipeBySlug } from '@/entities/recipe/model/recipes'
 import type { Recipe } from '@/entities/recipe/model/types'
 import { FavoriteButton } from '@/features/add-to-favorites/ui/FavoriteButton'
 import { AddToMenuButton } from '@/features/add-to-menu/ui/AddToMenuButton'
 import { WakeLockToggle } from '@/features/keep-screen-awake/ui/WakeLockToggle'
+import { ShareShoppingList } from '@/features/share-shopping-list/ui/ShareShoppingList'
 import { formatAmount, formatTime, pluralizePortions } from '@/shared/lib/format'
 import { useDocumentTitle } from '@/shared/lib/useDocumentTitle'
 import { PageTransition } from '@/shared/ui/PageTransition'
 import { CatalogState } from '@/shared/ui/CatalogState'
 import { motion } from 'motion/react'
 import { ArrowLeft, Check, ChevronRight, Clock3, Minus, Plus, UsersRound } from 'lucide-react'
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import './RecipePage.css'
 
@@ -47,6 +49,10 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
   const [checkedIngredients, setCheckedIngredients] = useState<Set<string>>(new Set())
   const [checkedSteps, setCheckedSteps] = useState<Set<string>>(new Set())
   const ratio = servings / recipe.servings
+  const shoppingItems = useMemo(
+    () => buildShoppingList([{ id: recipe.id, recipeId: recipe.id, servings }], [recipe]),
+    [recipe, servings],
+  )
   const toggle = (id: string, values: Set<string>, setValues: (value: Set<string>) => void) => {
     const next = new Set(values)
     if (next.has(id)) next.delete(id)
@@ -165,6 +171,7 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
           <p className="ingredients-panel__hint">
             Нажимайте на продукты, чтобы отметить уже подготовленные.
           </p>
+          <ShareShoppingList items={shoppingItems} title={`Что купить: ${recipe.title}`} />
         </aside>
 
         <section className="cooking-steps" aria-labelledby="steps-title">
