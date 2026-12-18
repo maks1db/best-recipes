@@ -44,7 +44,7 @@ export async function loadRecipes(signal: AbortSignal): Promise<Recipe[]> {
   }
 
   const index = value as CatalogIndex
-  return Promise.all(
+  const recipes = await Promise.all(
     index.recipes.map(async (path) => {
       if (typeof path !== 'string' || !/^[a-z0-9-]+\/recipe\.json$/.test(path)) {
         throw new Error(`index.json: некорректный путь ${String(path)}`)
@@ -55,4 +55,5 @@ export async function loadRecipes(signal: AbortSignal): Promise<Recipe[]> {
       )
     }),
   )
+  return recipes.reverse()
 }

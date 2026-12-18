@@ -1,0 +1,92 @@
+{
+  "id": "krevetki-s-chesnokom-v-aerogrile",
+  "slug": "krevetki-s-chesnokom-v-aerogrile",
+  "title": "Креветки с чесноком в аэрогриле",
+  "description": "Это невероятно вкусная закуска, которая никого не оставит равнодушным. Готовятся креветки очень просто и быстро. А приготовление в аэрогриле позволяет сохранить максимум полезных веществ и придать блюду неповторимый аромат и хрустящую корочку.",
+  "category": "dinner",
+  "cover": "krevetki-s-chesnokom-v-aerogrile/cover.jpg",
+  "gallery": [
+    "krevetki-s-chesnokom-v-aerogrile/gallery-1.jpg",
+    "krevetki-s-chesnokom-v-aerogrile/gallery-2.jpg",
+    "krevetki-s-chesnokom-v-aerogrile/gallery-3.jpg",
+    "krevetki-s-chesnokom-v-aerogrile/gallery-4.jpg",
+    "krevetki-s-chesnokom-v-aerogrile/gallery-5.jpg",
+    "krevetki-s-chesnokom-v-aerogrile/gallery-6.jpg"
+  ],
+  "time": 70,
+  "servings": 2,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Креветки варено-мороженые",
+      "amount": 400,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Чеснок",
+      "amount": 2,
+      "unit": "зубчика",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Оливковое масло",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Лимон",
+      "amount": 0.5,
+      "unit": "шт.",
+      "section": "fruits"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Черный молотый перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Соберите все необходимые ингредиенты для приготовления креветок с чесноком в аэрогриле по списку.",
+      "image": "krevetki-s-chesnokom-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Если у вас креветки замороженные, предварительно разморозьте их при комнатной температуре в течение 30-40 минут. Слейте образовавшуюся жидкость. Чеснок пропустите через пресс и добавьте к креветкам.",
+      "image": "krevetki-s-chesnokom-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Посолите, добавьте черный молотый перец по вкусу и выжмите сок половины лимона. Хорошо перемешайте креветки, чтобы каждая креветка пропиталась получившейся смесью. Оставьте креветки мариноваться на 15–20 минут при комнатной температуре.",
+      "image": "krevetki-s-chesnokom-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Разогрейте аэрогриль до температуры 200°C. Выстелите решетку аэрогриля фольгой или специальной бумагой для выпечки. Равномерно распределите замаринованные креветки на решетке. Готовьте креветки с чесноком в аэрогриле в течение 7–9 минут, периодически перемешивая.",
+      "image": "krevetki-s-chesnokom-v-aerogrile/step-04.jpg"
+    }
+  ],
+  "tags": [
+    "креветки с чесноком в аэрогриле"
+  ],
+  "source": {
+    "name": "Аймкук",
+    "url": "https://www.iamcook.ru/showrecipe/40215"
+  }
+}
