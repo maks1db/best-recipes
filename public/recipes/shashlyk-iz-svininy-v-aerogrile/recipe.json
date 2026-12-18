@@ -1,0 +1,109 @@
+{
+  "id": "shashlyk-iz-svininy-v-aerogrile",
+  "slug": "shashlyk-iz-svininy-v-aerogrile",
+  "title": "Шашлык из свинины в аэрогриле",
+  "description": "Аэрогриль вас выручит в любую погоду, когда на природу поехать невозможно. Приготовьте шашлык из свинины с помощью этой чудо-печи и насладитесь его сочным вкусом и ароматом вместе с родными, друзьями!",
+  "category": "dinner",
+  "cover": "shashlyk-iz-svininy-v-aerogrile/cover.jpg",
+  "gallery": [
+    "shashlyk-iz-svininy-v-aerogrile/gallery-1.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-2.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-3.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-4.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-5.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-6.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-7.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-8.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-9.jpg",
+    "shashlyk-iz-svininy-v-aerogrile/gallery-10.jpg"
+  ],
+  "time": 120,
+  "servings": 4,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Свинина",
+      "amount": 600,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Майонез",
+      "amount": 5,
+      "unit": "ст. л.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Приправа",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Лук репчатый",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Перец черный молотый",
+      "amount": 2,
+      "unit": "щепотки",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте указанные продукты. Выбирайте свиную шею или мякоть с лопатки с небольшим количеством сала, чтобы шашлык получился сочным, а не суховатым на вкус.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Срежьте с мяса жилы и пленки, промойте в воде и обсушите бумажными салфетками. Нарежьте порционными кубиками, кусочками и вложите в миску, салатник.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Очистите луковицу от шелухи и промойте в воде, нарежьте кольцами и добавьте в емкость.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Всыпьте приправу и немного молотого черного перца, выложите майонез любой жирности и перемешайте все. По желанию можете добавить другие специи и пряности. Оставьте мясо в маринаде минимум на 1-2 часа, а лучше на 4-6 часов.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Аккуратно нанизайте кусочки маринованного мяса на деревянные шпажки поочередно с кольцами лука.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Выложите на дно чаши аэрогриля пергаментную бумагу и смажьте ее растительным маслом. Выложите на нее шпажки с мясом и запекайте при 180 градусах примерно 15-20 минут в зависимости от величины нарезки и мощности вашей техники.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Через 10-12 минут обязательно переверните шашлык на другую сторону, чтобы он равномерно подрумянился и приготовился. Если у вас аэрогриль с двойным тэном, то этого можно не делать.",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Выложите горячие и аппетитные шашлыки из свинины на тарелку или доску и подайте к столу с любым соусом, овощным салатом, квашеными овощами и т.д. Приятного вам аппетита!",
+      "image": "shashlyk-iz-svininy-v-aerogrile/step-08.jpg"
+    }
+  ],
+  "tags": [
+    "шашлык из свинины в аэрогриле"
+  ],
+  "source": {
+    "name": "Повар.ру",
+    "url": "https://povar.ru/recipes/shashlyk_iz_svininy_v_aerogrile-15631.html"
+  }
+}
