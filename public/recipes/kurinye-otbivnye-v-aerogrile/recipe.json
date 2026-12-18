@@ -1,0 +1,128 @@
+{
+  "id": "kurinye-otbivnye-v-aerogrile",
+  "slug": "kurinye-otbivnye-v-aerogrile",
+  "title": "Куриные отбивные в аэрогриле",
+  "description": "Приготовить куриные отбивные в аэрогриле очень просто. Делюсь рецептом нежного куриного мяса, которое можно подать с любым гарниром. Получается вкусно и полезно!",
+  "category": "dinner",
+  "cover": "kurinye-otbivnye-v-aerogrile/cover.jpg",
+  "gallery": [
+    "kurinye-otbivnye-v-aerogrile/gallery-1.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-2.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-3.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-4.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-5.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-6.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-7.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-8.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-9.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-10.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-11.jpg",
+    "kurinye-otbivnye-v-aerogrile/gallery-12.jpg"
+  ],
+  "time": 45,
+  "servings": 5,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Куриное филе",
+      "amount": 500,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Панировочные сухари",
+      "amount": 100,
+      "unit": "г",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Яйцо",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Мука",
+      "amount": 2,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Специи",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте все ингредиенты по списку. Куриное филе промойте и обсушите. Чтобы готовые отбивные получились красивыми, а панировка плотно прилегала, сухари берите более крупного помола, насыщенно желтого цвета и уже со специями. Если у вас обычные белые сухари, самостоятельно добавьте в них для цвета паприки, куркумы, соли и перца по вкусу.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Куриное филе разрежьте на несколько частей.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Каждый кусочек слегка отбейте молоточком с двух сторон. Лучше накрыть кусочки филе пищевой плёнкой или пакетом, чтобы не слишком повреждать волокна и чтобы не было брызг.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Каждый кусочек куриного филе обваляйте сначала в муке.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "В отдельной мисочке соедините яйцо, соль и перец и взбейте до однородности. Если яйца мелкие, возьмите 2 штуки. Можете дополнить своими специями по вкусу. Затем обмакните куриное филе во взбитые яйца.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "В конце запанируйте в сухарях.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Таким образом подготовьте все отбивные.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Выложите заготовки в чашу аэрогриля.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Запекайте примерно 15 минут при температуре 200 градусов до румяной корочки. При необходимости в середине запекания отбивные переверните.",
+      "image": "kurinye-otbivnye-v-aerogrile/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Куриные отбивные в аэрогриле готовы. Переложите на тарелку и сразу подавайте к столу. Готовые остывшие отбивные храните в герметичной сухой таре в холодильнике до 3 дней. Приятного аппетита!",
+      "image": "kurinye-otbivnye-v-aerogrile/step-10.jpg"
+    }
+  ],
+  "tags": [
+    "куриные отбивные в аэрогриле"
+  ],
+  "source": {
+    "name": "Повар.ру",
+    "url": "https://povar.ru/recipes/kurinye_otbivnye_v_aerogrile-96183.html"
+  }
+}
