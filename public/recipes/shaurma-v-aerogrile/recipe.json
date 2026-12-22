@@ -1,0 +1,219 @@
+{
+  "id": "shaurma-v-aerogrile",
+  "slug": "shaurma-v-aerogrile",
+  "title": "Шаурма в аэрогриле",
+  "description": "Ищете рецепт домашней шаурмы? Расскажу, как приготовить шаурму в аэрогриле. Сочную, сытную, с большим количеством мяса и овощей. Получается ну очень вкусно!",
+  "category": "dinner",
+  "cover": "shaurma-v-aerogrile/cover.jpg",
+  "gallery": [
+    "shaurma-v-aerogrile/gallery-1.jpg",
+    "shaurma-v-aerogrile/gallery-2.jpg",
+    "shaurma-v-aerogrile/gallery-3.jpg",
+    "shaurma-v-aerogrile/gallery-4.jpg",
+    "shaurma-v-aerogrile/gallery-5.jpg",
+    "shaurma-v-aerogrile/gallery-6.jpg",
+    "shaurma-v-aerogrile/gallery-7.jpg",
+    "shaurma-v-aerogrile/gallery-8.jpg",
+    "shaurma-v-aerogrile/gallery-9.jpg",
+    "shaurma-v-aerogrile/gallery-10.jpg",
+    "shaurma-v-aerogrile/gallery-11.jpg",
+    "shaurma-v-aerogrile/gallery-12.jpg",
+    "shaurma-v-aerogrile/gallery-13.jpg",
+    "shaurma-v-aerogrile/gallery-14.jpg",
+    "shaurma-v-aerogrile/gallery-15.jpg",
+    "shaurma-v-aerogrile/gallery-16.jpg",
+    "shaurma-v-aerogrile/gallery-17.jpg",
+    "shaurma-v-aerogrile/gallery-18.jpg",
+    "shaurma-v-aerogrile/gallery-19.jpg"
+  ],
+  "time": 60,
+  "servings": 4,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Лаваш",
+      "amount": 300,
+      "unit": "г",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Огурец",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Помидор",
+      "amount": 2,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Грудка куриная",
+      "amount": 600,
+      "unit": "г",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Капуста",
+      "amount": 400,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Растительное масло",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Лимонный сок",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "fruits"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Специи",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Паприка",
+      "amount": 1,
+      "unit": "ст. л.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-10",
+      "name": "Кетчуп",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-11",
+      "name": "Майонез",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-12",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-13",
+      "name": "Перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте все ингредиенты по списку. Для шаурмы можно взять любую часть курицы. У меня грудка. Соус можете взять любой на свой вкус и в том количестве, в котором вы любите.",
+      "image": "shaurma-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Грудку срежьте с кости, если не используете готовое филе, промойте, обсушите и сделайте несколько глубоких надрезов ножом, чтобы она лучше промариновалась.",
+      "image": "shaurma-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Полейте мясо соком лимона, посыпьте солью и специями (перцем, паприкой) на свой вкус.",
+      "image": "shaurma-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Тщательно натрите со всех сторон и оставьте мариноваться на 15-20 минут.",
+      "image": "shaurma-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Решётку аэрогриля застелите пергаментом, смажьте его растительным маслом, выложите маринованное куриное филе и запеките при температуре 200 градусов в течение 20-25 минут.",
+      "image": "shaurma-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Если необходимо, за 5 минут до готовности, грудку можно перевернуть. Готовое филе переложите на тарелку и дайте немного остыть.",
+      "image": "shaurma-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Капусту тонко нашинкуйте, добавьте немного соли и помните руками, чтобы она стала мягче.",
+      "image": "shaurma-v-aerogrile/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Огурец нарежьте тонкой соломкой, помидоры небольшими дольками. Если помидоры сильно сочные, то жидкость с семенами можно убрать.",
+      "image": "shaurma-v-aerogrile/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "Грудку нарежьте небольшими кусочками.",
+      "image": "shaurma-v-aerogrile/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Подготовьте соус. У меня майонез и кетчуп практически в равных пропорциях.",
+      "image": "shaurma-v-aerogrile/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Если у вас большой лаваш, его можно разрезать на две части. У меня обычный квадратный, одну часть которого смажьте соусом и выложите овощи.",
+      "image": "shaurma-v-aerogrile/step-11.jpg"
+    },
+    {
+      "id": "step-12",
+      "text": "На овощи выложите куриное филе. Начинку берите в том количестве, в котором больше любите. Кому-то нравится побольше мяса, а кому-то соуса или овощей. Если любите с луком, можно добавить нарезанную луковицу, добавить тёртый сыр, болгарский перец и т.д.",
+      "image": "shaurma-v-aerogrile/step-12.jpg"
+    },
+    {
+      "id": "step-13",
+      "text": "Полейте начинку сверху любимым соусом, по желанию добавьте свежую зелень.",
+      "image": "shaurma-v-aerogrile/step-13.jpg"
+    },
+    {
+      "id": "step-14",
+      "text": "Сверните лаваш, подвернув края, в плотный рулет. Аналогично сформируйте остальную шаурму. Из указанного количества ингредиентов получается 4-5 штук, в зависимости от желаемых размеров и объёма начинки. В чашу аэрогриля у меня помещается за раз две шаурмы.",
+      "image": "shaurma-v-aerogrile/step-14.jpg"
+    },
+    {
+      "id": "step-15",
+      "text": "Уложите шаурму швом вниз и запеките при температуре 200 градусов в течение 5 минут.",
+      "image": "shaurma-v-aerogrile/step-15.jpg"
+    },
+    {
+      "id": "step-16",
+      "text": "Если необходимо подрумянить вторую сторону, аккуратно переверните и готовьте ещё пару минут.",
+      "image": "shaurma-v-aerogrile/step-16.jpg"
+    },
+    {
+      "id": "step-17",
+      "text": "Шаурма в аэрогриле готова. Подавайте шаурму сразу, пока она горячая, а лаваш хрустящий. Приятного аппетита!",
+      "image": "shaurma-v-aerogrile/step-17.jpg"
+    }
+  ],
+  "tags": [
+    "шаурма в аэрогриле"
+  ],
+  "source": {
+    "name": "Повар.ру",
+    "url": "https://povar.ru/recipes/shaurma_v_aerogrile-95784.html"
+  }
+}
