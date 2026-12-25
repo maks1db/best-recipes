@@ -1,0 +1,173 @@
+{
+  "id": "kurica-s-kartoshkoj-v-aerogrile",
+  "slug": "kurica-s-kartoshkoj-v-aerogrile",
+  "title": "Курица с картошкой в аэрогриле",
+  "description": "Попробуйте приготовить курицу с картошкой в аэрогриле по этому рецепту. Вы получите сразу основное блюдо с гарниром. Очень вкусно подавать самостоятельно с различными соусами или соленьями.",
+  "category": "dinner",
+  "cover": "kurica-s-kartoshkoj-v-aerogrile/cover.jpg",
+  "gallery": [
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-01.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-02.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-03.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-04.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-05.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-06.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-07.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-08.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-09.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-10.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-11.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-12.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-13.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-14.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-15.jpg",
+    "kurica-s-kartoshkoj-v-aerogrile/gallery-16.jpg"
+  ],
+  "time": 90,
+  "servings": 4,
+  "difficulty": "Средне",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Куриное филе",
+      "amount": 400,
+      "unit": "г",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Картофель",
+      "amount": 800,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Лук",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Морковь",
+      "amount": 1,
+      "unit": "шт.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Растительное масло",
+      "amount": 3,
+      "unit": "ст. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Чеснок",
+      "amount": 3,
+      "unit": "зубчика",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-7",
+      "name": "Специи",
+      "amount": 2,
+      "unit": "ч. л.",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-8",
+      "name": "Соль",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "pantry"
+    },
+    {
+      "id": "ingredient-9",
+      "name": "Перец",
+      "amount": null,
+      "unit": "по вкусу",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Подготовьте все ингредиенты по списку. Грудку промойте и обсушите. Овощи очистите и промойте под проточной водой. Специи берите на свой вкус, у меня паприка, готовая смесь для курицы и смесь для картофеля.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-01.jpg"
+    },
+    {
+      "id": "step-2",
+      "text": "Нарежьте грудку порционными кусочками и переложите в глубокую миску.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-02.jpg"
+    },
+    {
+      "id": "step-3",
+      "text": "Добавьте давленый чеснок, специи, соль и перец по вкусу и 1 ст.л. растительного масла.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-03.jpg"
+    },
+    {
+      "id": "step-4",
+      "text": "Перемешайте и оставьте мариноваться.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-04.jpg"
+    },
+    {
+      "id": "step-5",
+      "text": "Лук и морковь нарежьте произвольно, но не слишком мелко.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-05.jpg"
+    },
+    {
+      "id": "step-6",
+      "text": "Картофель нарежьте небольшой соломкой.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-06.jpg"
+    },
+    {
+      "id": "step-7",
+      "text": "Добавьте оставшееся растительное масло, соль, перец и специи по вкусу.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-07.jpg"
+    },
+    {
+      "id": "step-8",
+      "text": "Перемешайте.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-08.jpg"
+    },
+    {
+      "id": "step-9",
+      "text": "На решётку аэрогриля выложите фольгу или пергамент, формируя бортики. Первым слоем выложите лук и морковь.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-09.jpg"
+    },
+    {
+      "id": "step-10",
+      "text": "Далее идёт маринованная курица.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-10.jpg"
+    },
+    {
+      "id": "step-11",
+      "text": "Сверху выложите нарезанный картофель. Установите температуру 200 градусов и готовьте около 25 минут.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-11.jpg"
+    },
+    {
+      "id": "step-12",
+      "text": "За это время мясо пустит сок и будет томиться с луком и морковью, а картофель немного пропечётся и приобретёт золотистую корочку.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-12.jpg"
+    },
+    {
+      "id": "step-13",
+      "text": "Далее аккуратно всё перемешайте и продолжайте готовить при этой же температуре около 45 минут (или до готовности картофеля). Примерно каждые 15 минут необходимо перемешивать, чтобы грудка не пересохла, а картофель готовился равномерно.",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-13.jpg"
+    },
+    {
+      "id": "step-14",
+      "text": "Курица с картошкой в аэрогриле готова. Приятного аппетита!",
+      "image": "kurica-s-kartoshkoj-v-aerogrile/step-14.jpg"
+    }
+  ],
+  "tags": [
+    "курица с картошкой в аэрогриле"
+  ],
+  "source": {
+    "name": "Повар.ру",
+    "url": "https://povar.ru/recipes/kurica_s_kartoshkoi_v_aerogrile-31476.html"
+  }
+}
