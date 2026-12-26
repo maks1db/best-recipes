@@ -1,0 +1,67 @@
+{
+  "id": "zakuska-iz-bolgarskogo-perca-v-bekone-v-aerogrile",
+  "slug": "zakuska-iz-bolgarskogo-perca-v-bekone-v-aerogrile",
+  "title": "Закуска из болгарского перца в беконе в аэрогриле",
+  "description": "Вкусная закуска из болгарского перца в беконе в аэрогриле. Как просто и быстро приготовить блюдо для перекуса. Простой рецепт на праздник.",
+  "category": "dinner",
+  "cover": "zakuska-iz-bolgarskogo-perca-v-bekone-v-aerogrile/cover.jpg",
+  "gallery": [
+    "zakuska-iz-bolgarskogo-perca-v-bekone-v-aerogrile/gallery-1.jpg"
+  ],
+  "time": 12,
+  "servings": 4,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Перец болгарский",
+      "amount": 200,
+      "unit": "г",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Сыр Моцарелла",
+      "amount": 50,
+      "unit": "г",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Бекон сырокопченый",
+      "amount": 150,
+      "unit": "г",
+      "section": "meat"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Майонез",
+      "amount": 20,
+      "unit": "г",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Чеснок",
+      "amount": 1,
+      "unit": "шт.",
+      "note": "долька",
+      "section": "vegetables"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Сыр натираем на крупной треке, добавляем измельченный чеснок, майонез, все хорошо перемешиваем. Перец разрезаем на 8 долек, в каждую дольку кладем смесь сыра и майонеза и обматываем ломтиком бекона. Выкладываем все на решетку аэрогриля. Готовим на режиме \"Мультиповар 190С\" 12 минут."
+    }
+  ],
+  "tags": [
+    "аэрогриль",
+    "обед",
+    "ужин"
+  ],
+  "source": {
+    "name": "Pro Multivarka",
+    "url": "https://pro-multivarka.com/%D0%B7%D0%B0%D0%BA%D1%83%D1%81%D0%BA%D0%B0-%D0%B8%D0%B7-%D0%BF%D0%B5%D1%80%D1%86%D0%B0-%D0%B2-%D0%B1%D0%B5%D0%BA%D0%BE%D0%BD%D0%B5-%D0%B2-%D0%B0%D1%8D%D1%80%D0%BE%D0%B3%D1%80%D0%B8%D0%BB%D0%B5/"
+  }
+}

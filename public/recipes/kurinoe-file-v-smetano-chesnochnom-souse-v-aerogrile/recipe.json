@@ -1,0 +1,74 @@
+{
+  "id": "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile",
+  "slug": "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile",
+  "title": "Куриное филе в сметано-чесночном соусе в аэрогриле",
+  "description": "Вкусное куриное филе в сметано-чесночном соусе в аэрогриле. Как просто и быстро приготовить блюдо на обед или ужин. Рецепт на каждый день!",
+  "category": "dinner",
+  "cover": "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile/cover.jpg",
+  "gallery": [
+    "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile/gallery-1.jpg"
+  ],
+  "time": 18,
+  "servings": 4,
+  "difficulty": "Легко",
+  "ingredients": [
+    {
+      "id": "ingredient-1",
+      "name": "Куриное филе",
+      "amount": 700,
+      "unit": "г",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-2",
+      "name": "Сметана 20%",
+      "amount": 100,
+      "unit": "г",
+      "section": "dairy"
+    },
+    {
+      "id": "ingredient-3",
+      "name": "Чеснок",
+      "amount": 2,
+      "unit": "шт.",
+      "note": "дольки",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-4",
+      "name": "Перец чёрный молотый",
+      "amount": 0.5,
+      "unit": "ч. л.",
+      "section": "vegetables"
+    },
+    {
+      "id": "ingredient-5",
+      "name": "Паприка",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "other"
+    },
+    {
+      "id": "ingredient-6",
+      "name": "Соль",
+      "amount": 1,
+      "unit": "ч. л.",
+      "section": "pantry"
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-1",
+      "text": "Курицу нарезаем не очень крупно, добавляем соль, специи, чеснок, сметану, все перемешиваем и оставляем мариноваться на 15-20 минут. После этого замаринованные кусочки курицы выкладываем в один слой на решетку аэрогриля. На дно под решетку, я постелила бумагу для выпечки. Готовим на режиме \"Жарка\" 190С - 18 минут."
+    }
+  ],
+  "tags": [
+    "аэрогриль",
+    "обед",
+    "ужин"
+  ],
+  "source": {
+    "name": "Pro Multivarka",
+    "url": "https://pro-multivarka.com/%D0%BA%D1%83%D1%80%D0%B8%D0%BD%D0%BE%D0%B5-%D1%84%D0%B8%D0%BB%D0%B5-%D0%B2-%D1%81%D0%BC%D0%B5%D1%82%D0%B0%D0%BD%D0%BE-%D1%87%D0%B5%D1%81%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%BC-%D1%81%D0%BE%D1%83%D1%81/"
+  }
+}
